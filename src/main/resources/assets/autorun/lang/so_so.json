@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Bedeledeloa Auto-Bodnid",
   "config.autorun.toggleAutoJump.description": "Sii wad Auto-Bodnid markii Auto-Jeed la bilaabay",
   "key.autorun.toggle": "Bedeledeloa Auto-Jeed",
-  "title.autorun.config": "Auto-Jeed"
+  "title.autorun.config": "Auto-Jeed",
+  "config.autorun.autoJump.description": "Sii wad Auto-Bodnid markii Auto-Jeed la bilaabay",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

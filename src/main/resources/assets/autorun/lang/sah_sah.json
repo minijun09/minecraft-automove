@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Авто-сокуйу ӧйдүүрүлэ",
   "config.autorun.toggleAutoJump.description": "Авто-абыйа сокуонньу булла авто-сокуйу ӧйдүүрүлэ",
   "key.autorun.toggle": "Авто-абыйаны ӧйдүүрүлэ",
-  "title.autorun.config": "Авто-абыйа"
+  "title.autorun.config": "Авто-абыйа",
+  "config.autorun.autoJump.description": "Авто-абыйа сокуонньу булла авто-сокуйу ӧйдүүрүлэ",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

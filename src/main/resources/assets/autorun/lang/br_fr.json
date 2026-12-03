@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Togla Auto-Lamm",
   "config.autorun.toggleAutoJump.description": "Aotren Auto-Lamm pa vez Auto-Redek aktiv",
   "key.autorun.toggle": "Togla Auto-Redek",
-  "title.autorun.config": "Auto-Redek"
+  "title.autorun.config": "Auto-Redek",
+  "config.autorun.autoJump.description": "Aotren Auto-Lamm pa vez Auto-Redek aktiv",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Toggle, the Auto-Jump Doth",
   "config.autorun.toggleAutoJump.description": "Enable Auto-Jump whilst the Auto-Run art in motion, by thy hand",
   "key.autorun.toggle": "Toggle the Auto-Run",
-  "title.autorun.config": "Auto-Run Configuration: A Shakespearean Affair"
+  "title.autorun.config": "Auto-Run Configuration: A Shakespearean Affair",
+  "config.autorun.autoJump.description": "Enable Auto-Jump whilst the Auto-Run art in motion, by thy hand",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

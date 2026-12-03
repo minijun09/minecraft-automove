@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Авто-секерүне үзгәрт",
   "config.autorun.toggleAutoJump.description": "Авто-йөгерү актив булганда авто-секерүне үзгәрт",
   "key.autorun.toggle": "Авто-йөгерүне үзгәрт",
-  "title.autorun.config": "Авто-йөгерү"
+  "title.autorun.config": "Авто-йөгерү",
+  "config.autorun.autoJump.description": "Авто-йөгерү актив булганда авто-секерүне үзгәрт",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

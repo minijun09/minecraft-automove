@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Pja'i Auto-Si'",
   "config.autorun.toggleAutoJump.description": "Yo'o Auto-Si' ki'an Auto-K'awe yo'o",
   "key.autorun.toggle": "Pja'i Auto-K'awe",
-  "title.autorun.config": "Auto-K'awe"
+  "title.autorun.config": "Auto-K'awe",
+  "config.autorun.autoJump.description": "Yo'o Auto-Si' ki'an Auto-K'awe yo'o",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

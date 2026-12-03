@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Perjungti Auto-Šuolį",
   "config.autorun.toggleAutoJump.description": "Įjunkite Auto-Šuolį, kai Auto-Bėgimas yra aktyvus",
   "key.autorun.toggle": "Perjungti Auto-Bėgimą",
-  "title.autorun.config": "Auto-Bėgimas"
+  "title.autorun.config": "Auto-Bėgimas",
+  "config.autorun.autoJump.description": "Įjunkite Auto-Šuolį, kai Auto-Bėgimas yra aktyvus",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

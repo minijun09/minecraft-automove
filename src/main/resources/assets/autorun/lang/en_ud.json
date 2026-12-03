@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "dɯnſ oʇn∀ǝlƃƃoⱯ",
   "config.autorun.toggleAutoJump.description": "ǝʌᴉʇɔɐ sᴉ uᴚ-oʇn∀ ǝlᴉɥʍ dɯnſ-oʇn∀ǝlqɐuƎ",
   "key.autorun.toggle": "uᴚ-oʇn∀ ǝlƃƃoⱯ",
-  "title.autorun.config": "uᴚ-oʇn∀"
+  "title.autorun.config": "uᴚ-oʇn∀",
+  "config.autorun.autoJump.description": "ǝʌᴉʇɔɐ sᴉ uᴚ-oʇn∀ ǝlᴉɥʍ dɯnſ-oʇn∀ǝlqɐuƎ",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

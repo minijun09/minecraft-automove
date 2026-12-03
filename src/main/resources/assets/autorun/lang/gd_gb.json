@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Togla Auto-Leum",
   "config.autorun.toggleAutoJump.description": "Cuir an comas Auto-Leum fhad 's a tha Auto-Ruith gnìomhach",
   "key.autorun.toggle": "Togla Auto-Ruith",
-  "title.autorun.config": "Auto-Ruith"
+  "title.autorun.config": "Auto-Ruith",
+  "config.autorun.autoJump.description": "Cuir an comas Auto-Leum fhad 's a tha Auto-Ruith gnìomhach",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

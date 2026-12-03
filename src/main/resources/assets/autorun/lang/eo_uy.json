@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Ŝanĝi Aŭto-Salto",
   "config.autorun.toggleAutoJump.description": "Aktivigi Aŭto-Salton dum Aŭto-Kuri estas aktiva",
   "key.autorun.toggle": "Ŝanĝi Aŭto-Kuron",
-  "title.autorun.config": "Aŭto-Kuri"
+  "title.autorun.config": "Aŭto-Kuri",
+  "config.autorun.autoJump.description": "Aktivigi Aŭto-Salton dum Aŭto-Kuri estas aktiva",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

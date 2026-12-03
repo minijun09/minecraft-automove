@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Pārslēgt Auto-Lēcienu",
   "config.autorun.toggleAutoJump.description": "Iespējojiet Auto-Lēcienu, kamēr Auto-Skraidīšana ir aktīva",
   "key.autorun.toggle": "Pārslēgt Auto-Skraidīšanu",
-  "title.autorun.config": "Auto-Skraidīšana"
+  "title.autorun.config": "Auto-Skraidīšana",
+  "config.autorun.autoJump.description": "Iespējojiet Auto-Lēcienu, kamēr Auto-Skraidīšana ir aktīva",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

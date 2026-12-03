@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Toglo Auto-Neidio",
   "config.autorun.toggleAutoJump.description": "Galluogi Auto-Neidio tra mae Auto-Rhedeg yn weithredol",
   "key.autorun.toggle": "Toglo Auto-Rhedeg",
-  "title.autorun.config": "Auto-Rhedeg"
+  "title.autorun.config": "Auto-Rhedeg",
+  "config.autorun.autoJump.description": "Galluogi Auto-Neidio tra mae Auto-Rhedeg yn weithredol",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

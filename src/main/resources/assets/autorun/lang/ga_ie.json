@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Scoránaigh an Auto-Léim",
   "config.autorun.toggleAutoJump.description": "Cumasaigh an Auto-Léim agus an tAuto-Rith gníomhach",
   "key.autorun.toggle": "Scoránaigh an Auto-Rith",
-  "title.autorun.config": "Auto-Rith"
+  "title.autorun.config": "Auto-Rith",
+  "config.autorun.autoJump.description": "Cumasaigh an Auto-Léim agus an tAuto-Rith gníomhach",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

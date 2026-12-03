@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "ഓട്ടോ-ജമ്പ് ടോഗിൾ ചെയ്യുക",
   "config.autorun.toggleAutoJump.description": "ഓട്ടോ-റൺ സജീവമായിരിക്കുമ്പോൾ ഓട്ടോ-ജമ്പ് സജീവമാക്കുക",
   "key.autorun.toggle": "ഓട്ടോ-റൺ ടോഗിൾ ചെയ്യുക",
-  "title.autorun.config": "ഓട്ടോ-റൺ"
+  "title.autorun.config": "ഓട്ടോ-റൺ",
+  "config.autorun.autoJump.description": "ഓട്ടോ-റൺ സജീവമായിരിക്കുമ്പോൾ ഓട്ടോ-ജമ്പ് സജീവമാക്കുക",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

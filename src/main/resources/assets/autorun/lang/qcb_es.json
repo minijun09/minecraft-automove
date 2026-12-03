@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Cambiar el Sautu Automáticu",
   "config.autorun.toggleAutoJump.description": "Habilitar el Sautu Automáticu mientras que la Carrera Automática ta activá",
   "key.autorun.toggle": "Cambiar la Carrera Automática",
-  "title.autorun.config": "Carrera Automática"
+  "title.autorun.config": "Carrera Automática",
+  "config.autorun.autoJump.description": "Habilitar el Sautu Automáticu mientras que la Carrera Automática ta activá",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

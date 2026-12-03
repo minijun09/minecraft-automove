@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Johtolahka Auto-vahca",
   "config.autorun.toggleAutoJump.description": "Aktivitere Auto-vahca go Auto-juoigi lea aktihva",
   "key.autorun.toggle": "Johtolahka Auto-juoigi",
-  "title.autorun.config": "Auto-juoigi"
+  "title.autorun.config": "Auto-juoigi",
+  "config.autorun.autoJump.description": "Aktivitere Auto-vahca go Auto-juoigi lea aktihva",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

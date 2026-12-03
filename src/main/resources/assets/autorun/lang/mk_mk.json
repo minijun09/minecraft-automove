@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Вклучување Авто-скок",
   "config.autorun.toggleAutoJump.description": "Активирај Авто-скок кога е активна Авто-трката",
   "key.autorun.toggle": "Вклучување Авто-трка",
-  "title.autorun.config": "Авто-трка"
+  "title.autorun.config": "Авто-трка",
+  "config.autorun.autoJump.description": "Активирај Авто-скок кога е активна Авто-трката",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

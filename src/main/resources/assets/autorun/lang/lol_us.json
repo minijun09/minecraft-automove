@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Flip da auto jumpz",
   "config.autorun.toggleAutoJump.description": "Much jump, enable auto-jump wen auto-run is goings on",
   "key.autorun.toggle": "Togglez da auto-runings",
-  "title.autorun.config": "Auto-Run: So Speed, Much Tired, Very WOW"
+  "title.autorun.config": "Auto-Run: So Speed, Much Tired, Very WOW",
+  "config.autorun.autoJump.description": "Much jump, enable auto-jump wen auto-run is goings on",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

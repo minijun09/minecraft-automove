@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "آٹو-جمپ ٹوگل کریں",
   "config.autorun.toggleAutoJump.description": "جب آٹو-رن فعال ہو تو آٹو-جمپ فعال کریں",
   "key.autorun.toggle": "آٹو-رن ٹوگل کریں",
-  "title.autorun.config": "آٹو-رن"
+  "title.autorun.config": "آٹو-رن",
+  "config.autorun.autoJump.description": "جب آٹو-رن فعال ہو تو آٹو-جمپ فعال کریں",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

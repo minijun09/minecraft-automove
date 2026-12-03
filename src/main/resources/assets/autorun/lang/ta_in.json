@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "தன்னியக் சாய்வுப் பெயர்ச்சியை மாற்ற",
   "config.autorun.toggleAutoJump.description": "தன்னியக் கோட்ட ஓட்டம் சக்திமான போது தன்னியக் சாய்வுப் பெயர்ச்சியை செயல்படுத்த",
   "key.autorun.toggle": "தன்னியக் கோட்ட ஓட்டம் மாற்ற",
-  "title.autorun.config": "தன்னியக் கோட்ட ஓட்டம்"
+  "title.autorun.config": "தன்னியக் கோட்ட ஓட்டம்",
+  "config.autorun.autoJump.description": "தன்னியக் கோட்ட ஓட்டம் சக்திமான போது தன்னியக் சாய்வுப் பெயர்ச்சியை செயல்படுத்த",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

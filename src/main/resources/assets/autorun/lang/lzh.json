@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "自動跳躍ヲ切替フル",
   "config.autorun.toggleAutoJump.description": "自動跑步啟動時ニ自動跳躍ヲ有效ニスル",
   "key.autorun.toggle": "自動跑步ヲ切替フル",
-  "title.autorun.config": "自動跑步"
+  "title.autorun.config": "自動跑步",
+  "config.autorun.autoJump.description": "自動跑步啟動時ニ自動跳躍ヲ有效ニスル",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

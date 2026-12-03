@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "ავტო-ნახტომის ჩართვა/გამორთვა",
   "config.autorun.toggleAutoJump.description": "ავტო-ნახტომის ჩართვა, როდესაც ავტო-სირბილი აქტიურია",
   "key.autorun.toggle": "ავტო-სირბილის ჩართვა/გამორთვა",
-  "title.autorun.config": "ავტო-სირბილი"
+  "title.autorun.config": "ავტო-სირბილი",
+  "config.autorun.autoJump.description": "ავტო-ნახტომის ჩართვა, როდესაც ავტო-სირბილი აქტიურია",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

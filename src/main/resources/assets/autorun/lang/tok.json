@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "sike taso jump",
   "config.autorun.toggleAutoJump.description": "jump li lon, lon tenpo pi auto-run li lon",
   "key.autorun.toggle": "pali pi auto-run",
-  "title.autorun.config": "auto-run pi pana sinpin"
+  "title.autorun.config": "auto-run pi pana sinpin",
+  "config.autorun.autoJump.description": "jump li lon, lon tenpo pi auto-run li lon",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

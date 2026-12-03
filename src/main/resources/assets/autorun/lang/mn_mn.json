@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Автоматаар үсрэх сольих",
   "config.autorun.toggleAutoJump.description": "Автоматаар гүйлгүүр идэвхтэй үед автоматаар үсрэхийг идэвхжүүлэх",
   "key.autorun.toggle": "Автоматаар гүйлгүүр сольих",
-  "title.autorun.config": "Автоматаар гүйлгүүр"
+  "title.autorun.config": "Автоматаар гүйлгүүр",
+  "config.autorun.autoJump.description": "Автоматаар гүйлгүүр идэвхтэй үед автоматаар үсрэхийг идэвхжүүлэх",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

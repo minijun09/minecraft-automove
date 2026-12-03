@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Автоматты секирүүнү которгөлөө",
   "config.autorun.toggleAutoJump.description": "Автоматты чуркоо активдүү болгондо автоматты секирүүнү иштеттүү",
   "key.autorun.toggle": "Автоматты чуркоону которгөлөө",
-  "title.autorun.config": "Автоматты чуркоо"
+  "title.autorun.config": "Автоматты чуркоо",
+  "config.autorun.autoJump.description": "Автоматты чуркоо активдүү болгондо автоматты секирүүнү иштеттүү",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

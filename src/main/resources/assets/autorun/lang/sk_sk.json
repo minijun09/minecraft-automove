@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Prepnúť auto-skok",
   "config.autorun.toggleAutoJump.description": "Povoliť auto-skok, keď je auto-beh aktívny",
   "key.autorun.toggle": "Prepnúť auto-beh",
-  "title.autorun.config": "Auto-beh"
+  "title.autorun.config": "Auto-beh",
+  "config.autorun.autoJump.description": "Povoliť auto-skok, keď je auto-beh aktívny",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

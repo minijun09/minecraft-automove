@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "अटो-जम्प टगल गर्नु",
   "config.autorun.toggleAutoJump.description": "अटो-रन सक्रिय भएको बेला अटो-जम्प सक्षम गर्नु",
   "key.autorun.toggle": "अटो-रन टगल गर्नु",
-  "title.autorun.config": "अटो-रन"
+  "title.autorun.config": "अटो-रन",
+  "config.autorun.autoJump.description": "अटो-रन सक्रिय भएको बेला अटो-जम्प सक्षम गर्नु",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

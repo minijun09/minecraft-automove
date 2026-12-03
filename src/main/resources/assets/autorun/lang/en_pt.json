@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Toggle the Peg-Leg Leap",
   "config.autorun.toggleAutoJump.description": "Enable the Auto-Jump whilst the Auto-Run sails be unfurled",
   "key.autorun.toggle": "Hoist or Lower Auto-Run",
-  "title.autorun.config": "Auto-Run: A Pirate's Delight"
+  "title.autorun.config": "Auto-Run: A Pirate's Delight",
+  "config.autorun.autoJump.description": "Enable the Auto-Jump whilst the Auto-Run sails be unfurled",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "ਆਟੋ-ਜੰਪ ਟੋਗਲ ਕਰੋ",
   "config.autorun.toggleAutoJump.description": "ਆਟੋ-ਰਨ ਸਰਗਰਮ ਹੋਣ ਵੇਲੇ ਆਟੋ-ਜੰਪ ਸਮਰਥ ਕਰੋ",
   "key.autorun.toggle": "ਆਟੋ-ਰਨ ਟੋਗਲ ਕਰੋ",
-  "title.autorun.config": "ਆਟੋ-ਰਨ"
+  "title.autorun.config": "ਆਟੋ-ਰਨ",
+  "config.autorun.autoJump.description": "ਆਟੋ-ਰਨ ਸਰਗਰਮ ਹੋਣ ਵੇਲੇ ਆਟੋ-ਜੰਪ ਸਮਰਥ ਕਰੋ",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

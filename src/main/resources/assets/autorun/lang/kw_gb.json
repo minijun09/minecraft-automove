@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Chanja Auto-Lamm",
   "config.autorun.toggleAutoJump.description": "Gallos Auto-Lamm dell Auto-Kynnyow agan",
   "key.autorun.toggle": "Chanja Auto-Kynnyow",
-  "title.autorun.config": "Auto-Kynnyow"
+  "title.autorun.config": "Auto-Kynnyow",
+  "config.autorun.autoJump.description": "Gallos Auto-Lamm dell Auto-Kynnyow agan",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

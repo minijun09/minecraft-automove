@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Ch'amataña Auto-P'iti",
   "config.autorun.toggleAutoJump.description": "Liwanaña Auto-P'iti sapa Auto-T'aqiña tukuña",
   "key.autorun.toggle": "Ch'amataña Auto-T'aqiña",
-  "title.autorun.config": "Auto-T'aqiña"
+  "title.autorun.config": "Auto-T'aqiña",
+  "config.autorun.autoJump.description": "Liwanaña Auto-P'iti sapa Auto-T'aqiña tukuña",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

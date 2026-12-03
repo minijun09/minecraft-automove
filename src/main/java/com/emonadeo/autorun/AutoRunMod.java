@@ -112,7 +112,7 @@ public class AutoRunMod implements ClientModInitializer {
 
 	private static void activateAutoRun(Minecraft client) {
 		if (configShowMessage) {
-			client.player.sendOverlayMessage(Component.literal("Activating Auto-Run"));
+			client.player.sendOverlayMessage(Component.translatable("commands.autorun.enable"));
 		}
 
 		if (configToggleAutoJump) {
@@ -147,7 +147,7 @@ public class AutoRunMod implements ClientModInitializer {
 
 	private static void deactivateAutoRun(Minecraft client) {
 		if (configShowMessage) {
-			client.player.sendOverlayMessage(Component.literal("Deactivating Auto-Run"));
+			client.player.sendOverlayMessage(Component.translatable("commands.autorun.disable"));
 		}
 
 		overrideForward = false;
@@ -171,9 +171,9 @@ public class AutoRunMod implements ClientModInitializer {
 			}
 			cfg.load(new FileInputStream(file));
 			configAlwaysSprint = Boolean.parseBoolean(cfg.getProperty("alwaysSprint", "false"));
-			configPersistAutoRun = Boolean.parseBoolean(cfg.getProperty("persistAutoRun", "false"));
+			configPersistAutoRun = Boolean.parseBoolean(cfg.getProperty("persistAutoRun", cfg.getProperty("togglePersistAutoRun", "false")));
 			configShowMessage = Boolean.parseBoolean(cfg.getProperty("showMessage", "true"));
-			configToggleAutoJump = Boolean.parseBoolean(cfg.getProperty("toggleAutoJump", "true"));
+			configToggleAutoJump = Boolean.parseBoolean(cfg.getProperty("autoJump", cfg.getProperty("toggleAutoJump", "true")));
 		} catch (IOException e) {
 			e.printStackTrace();
 		}
@@ -185,7 +185,7 @@ public class AutoRunMod implements ClientModInitializer {
 			fos.write(("alwaysSprint=" + configAlwaysSprint + "\n").getBytes());
 			fos.write(("persistAutoRun=" + configPersistAutoRun + "\n").getBytes());
 			fos.write(("showMessage=" + configShowMessage + "\n").getBytes());
-			fos.write(("toggleAutoJump=" + configToggleAutoJump + "\n").getBytes());
+			fos.write(("autoJump=" + configToggleAutoJump + "\n").getBytes());
 			fos.close();
 		} catch (IOException e) {
 			e.printStackTrace();

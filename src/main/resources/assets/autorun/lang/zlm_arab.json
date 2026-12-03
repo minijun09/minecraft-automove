@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "بديل Auto-Jump",
   "config.autorun.toggleAutoJump.description": "قم بتفعيل Auto-Jump عندما يكون Auto-Run نشطاً",
   "key.autorun.toggle": "بديل Auto-Run",
-  "title.autorun.config": "Auto-Run"
+  "title.autorun.config": "Auto-Run",
+  "config.autorun.autoJump.description": "قم بتفعيل Auto-Jump عندما يكون Auto-Run نشطاً",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

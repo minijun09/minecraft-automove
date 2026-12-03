@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Slå Auto-Hopp på/av",
   "config.autorun.toggleAutoJump.description": "Slå Auto-Hopp på medan Auto-Sprint vert aktivt",
   "key.autorun.toggle": "Slå Auto-Sprint på/av",
-  "title.autorun.config": "Auto-Sprint"
+  "title.autorun.config": "Auto-Sprint",
+  "config.autorun.autoJump.description": "Slå Auto-Hopp på medan Auto-Sprint vert aktivt",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

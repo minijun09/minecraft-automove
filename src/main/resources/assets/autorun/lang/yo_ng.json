@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Yí Auto-Fò Padà",
   "config.autorun.toggleAutoJump.description": "Jáde Auto-Fò nígbàti Auto-Ṣọ́ọ̀ọ́-Lọ jẹ́ ńlá",
   "key.autorun.toggle": "Yí Auto-Ṣọ́ọ̀ọ́-Lọ Padà",
-  "title.autorun.config": "Auto-Ṣọ́ọ̀ọ́-Lọ"
+  "title.autorun.config": "Auto-Ṣọ́ọ̀ọ́-Lọ",
+  "config.autorun.autoJump.description": "Jáde Auto-Fò nígbàti Auto-Ṣọ́ọ̀ọ́-Lọ jẹ́ ńlá",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

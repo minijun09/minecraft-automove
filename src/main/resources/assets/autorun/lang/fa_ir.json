@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "تغییر پرش خودکار",
   "config.autorun.toggleAutoJump.description": "فعال کردن پرش خودکار در حالی که اجرای خودکار فعال است",
   "key.autorun.toggle": "تغییر اجرای خودکار",
-  "title.autorun.config": "اجرای خودکار"
+  "title.autorun.config": "اجرای خودکار",
+  "config.autorun.autoJump.description": "فعال کردن پرش خودکار در حالی که اجرای خودکار فعال است",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

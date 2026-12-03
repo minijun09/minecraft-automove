@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Пераключыць авта-скок",
   "config.autorun.toggleAutoJump.description": "Уключыць авта-скок пры актыўным авта-беге",
   "key.autorun.toggle": "Пераключыць авта-бег",
-  "title.autorun.config": "Авта-бег"
+  "title.autorun.config": "Авта-бег",
+  "config.autorun.autoJump.description": "Уключыць авта-скок пры актыўным авта-беге",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

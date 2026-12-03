@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Auto-Jump taQ",
   "config.autorun.toggleAutoJump.description": "Auto-Jump 'e' Daq chap 'ach Auto-Run taq",
   "key.autorun.toggle": "Auto-Run taQ",
-  "title.autorun.config": "Auto-Run: Qapla'!"
+  "title.autorun.config": "Auto-Run: Qapla'!",
+  "config.autorun.autoJump.description": "Auto-Jump 'e' Daq chap 'ach Auto-Run taq",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

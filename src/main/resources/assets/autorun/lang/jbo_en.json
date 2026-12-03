@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "satci autho salti",
   "config.autorun.toggleAutoJump.description": "salti cu krastu ca lo nu autho cu krastu",
   "key.autorun.toggle": "satci autho",
-  "title.autorun.config": "autho prami"
+  "title.autorun.config": "autho prami",
+  "config.autorun.autoJump.description": "salti cu krastu ca lo nu autho cu krastu",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

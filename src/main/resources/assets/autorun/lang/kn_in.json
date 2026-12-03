@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "ಸ್ವಯಂ-ಜಿಂಪ್ ಅಲ್ಟರ್ನೇಟ್",
   "config.autorun.toggleAutoJump.description": "ಸ್ವಯಂ-ಚಲನ ಓಡುವಿಕೆ ಸಕ್ರಿಯವಾದಾಗ ಸ್ವಯಂ-ಜಿಂಪ್ ಸಕ್ರಿಯ ಮಾಡಿ",
   "key.autorun.toggle": "ಸ್ವಯಂ-ಚಲನ ಓಡುವಿಕೆ ಅಲ್ಟರ್ನೇಟ್",
-  "title.autorun.config": "ಸ್ವಯಂ-ಚಲನ ಓಡುವಿಕೆ"
+  "title.autorun.config": "ಸ್ವಯಂ-ಚಲನ ಓಡುವಿಕೆ",
+  "config.autorun.autoJump.description": "ಸ್ವಯಂ-ಚಲನ ಓಡುವಿಕೆ ಸಕ್ರಿಯವಾದಾಗ ಸ್ವಯಂ-ಜಿಂಪ್ ಸಕ್ರಿಯ ಮಾಡಿ",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

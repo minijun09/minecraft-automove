@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Tzoik Auto-Ik'",
   "config.autorun.toggleAutoJump.description": "Ak'ot Auto-Ik' ta'ox te Auto-Kayem aywa",
   "key.autorun.toggle": "Tzoik Auto-Kayem",
-  "title.autorun.config": "Auto-Kayem"
+  "title.autorun.config": "Auto-Kayem",
+  "config.autorun.autoJump.description": "Ak'ot Auto-Ik' ta'ox te Auto-Kayem aywa",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

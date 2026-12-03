@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Tilya i Auro-Aina",
   "config.autorun.toggleAutoJump.description": "Coira Auro-Aina ve i Auro-Rasta vennya",
   "key.autorun.toggle": "Tilya i Auro-Rasta",
-  "title.autorun.config": "Auro-Rasta"
+  "title.autorun.config": "Auro-Rasta",
+  "config.autorun.autoJump.description": "Coira Auro-Aina ve i Auro-Rasta vennya",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

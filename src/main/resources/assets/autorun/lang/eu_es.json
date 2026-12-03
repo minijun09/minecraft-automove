@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Txandakatu Auto-Jauzia",
   "config.autorun.toggleAutoJump.description": "Aktibatu Auto-Jauzia Auto-Korrika aktiboan dagoen bitartean",
   "key.autorun.toggle": "Txandakatu Auto-Korrika",
-  "title.autorun.config": "Auto-Korrika"
+  "title.autorun.config": "Auto-Korrika",
+  "config.autorun.autoJump.description": "Aktibatu Auto-Jauzia Auto-Korrika aktiboan dagoen bitartean",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

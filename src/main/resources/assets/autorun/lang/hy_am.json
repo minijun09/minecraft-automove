@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Փոխել Ավտո-Թռիչքը",
   "config.autorun.toggleAutoJump.description": "Միացրեք Ավտո-Թռիչքը, երբ Ավտո-Վազումը ակտիվ է",
   "key.autorun.toggle": "Փոխել Ավտո-Վազումը",
-  "title.autorun.config": "Ավտո-Վազում"
+  "title.autorun.config": "Ավտո-Վազում",
+  "config.autorun.autoJump.description": "Միացրեք Ավտո-Թռիչքը, երբ Ավտո-Վազումը ակտիվ է",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Toggle Self-Leap",
   "config.autorun.toggleAutoJump.description": "Turn on Self-Leap when Auto-Running is live",
   "key.autorun.toggle": "Toggle Auto-Running",
-  "title.autorun.config": "Auto-Running"
+  "title.autorun.config": "Auto-Running",
+  "config.autorun.autoJump.description": "Turn on Self-Leap when Auto-Running is live",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

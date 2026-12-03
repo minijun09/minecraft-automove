@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Togglem Auto-Salta",
   "config.autorun.toggleAutoJump.description": "Enablem Auto-Salta dun Auto-Kur aktiva",
   "key.autorun.toggle": "Togglem Auto-Kur",
-  "title.autorun.config": "Auto-Kur Configuration"
+  "title.autorun.config": "Auto-Kur Configuration",
+  "config.autorun.autoJump.description": "Enablem Auto-Salta dun Auto-Kur aktiva",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "Nahuatiloni Auto-Nextlani",
   "config.autorun.toggleAutoJump.description": "Pihui Auto-Nextlani ipan ye Auto-Ollin piya",
   "key.autorun.toggle": "Nahuatiloni Auto-Ollin",
-  "title.autorun.config": "Auto-Ollin"
+  "title.autorun.config": "Auto-Ollin",
+  "config.autorun.autoJump.description": "Pihui Auto-Nextlani ipan ye Auto-Ollin piya",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }

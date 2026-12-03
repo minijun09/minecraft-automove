@@ -9,5 +9,8 @@
   "config.autorun.toggleAutoJump": "P'ix Auto-Och'",
   "config.autorun.toggleAutoJump.description": "K'alaj Auto-Och' sa'a Auto-K'ohow k'alaj",
   "key.autorun.toggle": "P'ix Auto-K'ohow",
-  "title.autorun.config": "Auto-K'ohow"
+  "title.autorun.config": "Auto-K'ohow",
+  "config.autorun.autoJump.description": "K'alaj Auto-Och' sa'a Auto-K'ohow k'alaj",
+  "commands.autorun.disable": "Deactivating Auto-Run",
+  "commands.autorun.enable": "Activating Auto-Run"
 }
