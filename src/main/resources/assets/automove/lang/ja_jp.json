@@ -1,0 +1,14 @@
+{
+  "commands.automove.disable": "自動走行を無効化しています",
+  "commands.automove.enable": "自動走行を有効化しています",
+  "config.automove.alwaysSprint": "常に疾走",
+  "config.automove.alwaysSprint.description": "自動走行中は常に疾走します",
+  "config.automove.autoJump.description": "自動走行中に自動ジャンプを有効にします",
+  "config.automove.general": "一般設定",
+  "config.automove.persistAutoMove": "自動走行を保持",
+  "config.automove.persistAutoMove.description": "ディメンション、サーバー、リスポーン後も自動走行の状態を保持します",
+  "config.automove.showMessage": "メッセージを表示",
+  "config.automove.showMessage.description": "自動走行を切り替える時にメッセージを表示します",
+  "key.automove.toggle": "自動走行を切り替え",
+  "title.automove.config": "AutoMove"
+}
