@@ -1,0 +1,10 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "com.emonadeo.automove.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": ["InputClientMixin", "LocalPlayerClientMixin"],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

@@ -1,0 +1,14 @@
+{
+  "commands.automove.disable": "Desactivando la ejecución automática",
+  "commands.automove.enable": "Activando la ejecución automática",
+  "config.automove.alwaysSprint": "Siempre correr",
+  "config.automove.alwaysSprint.description": "Siempre correr mientras la ejecución automática esté activa",
+  "config.automove.autoJump.description": "Habilitar salto automático mientras la ejecución automática esté activa",
+  "config.automove.general": "General",
+  "config.automove.persistAutoMove": "Persistir la ejecución automática",
+  "config.automove.persistAutoMove.description": "Mantener la ejecución automática activada entre dimensiones, servidores y reapariciones",
+  "config.automove.showMessage": "Mostrar mensaje",
+  "config.automove.showMessage.description": "Mostrar un mensaje al cambiar la ejecución automática",
+  "key.automove.toggle": "Cambiar la ejecución automática",
+  "title.automove.config": "AutoMove"
+}
