@@ -38,7 +38,7 @@ public class AutoRun implements ClientModInitializer {
         AutoRun.keyBinding = FabricKeyBinding.Builder.create(
                 new Identifier(AutoRun.MODID, "toggle"),
                 InputUtil.Type.KEYSYM,
-                GLFW.GLFW_KEY_P, // Default to 'p'
+                GLFW.GLFW_KEY_V, // Default to 'v'
                 "key.categories.movement" // Append movement category
         ).build();
 
