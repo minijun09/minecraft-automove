@@ -3,7 +3,7 @@
   "id": "autorun",
   "version": "${mod_version}",
 
-  "name": "AutoRun",
+  "name": "Auto-Run",
   "description": "Hands-free walking and sprinting",
   "authors": [
     "Emonadeo"
