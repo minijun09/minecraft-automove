@@ -41,11 +41,9 @@ You can also hit the sprint key to sprint while auto-walking.
 
 This keybind can be customized in the controls options.
 
-
 > [!NOTE]
-> In `mc26.1-v1.5.0` and before the default key was <kbd>O</kbd>.
-> In `mc26.2-v1.6.0` this has been changed to <kbd>V</kbd> to not conflict with
-> the new friend list introduced in 26.2.
+> The default key is <kbd>V</kbd> on every branch.
+> Existing keybindings can be changed in the controls options.
 
 ## Disclaimer
 
