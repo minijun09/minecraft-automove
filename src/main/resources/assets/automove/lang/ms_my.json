@@ -1,0 +1,14 @@
+{
+  "commands.automove.disable": "Menyahaktifkan Larian automatik",
+  "commands.automove.enable": "Mengaktifkan Larian automatik",
+  "config.automove.alwaysSprint": "Sentiasa berlari cepat",
+  "config.automove.alwaysSprint.description": "Sentiasa berlari cepat apabila Larian Automatik aktif",
+  "config.automove.autoJump.description": "Dayakan Lompatan Automatik apabila Larian Automatik aktif",
+  "config.automove.general": "Umum",
+  "config.automove.persistAutoMove": "Kekalkan Larian Automatik",
+  "config.automove.persistAutoMove.description": "Kekalkan status Larian Automatik apabila menukar dimensi, pelayan, dan penghidupan semula",
+  "config.automove.showMessage": "Paparkan mesej",
+  "config.automove.showMessage.description": "Paparkan mesej apabila menukar Larian Automatik",
+  "key.automove.toggle": "Togol Larian Automatik",
+  "title.automove.config": "AutoMove"
+}

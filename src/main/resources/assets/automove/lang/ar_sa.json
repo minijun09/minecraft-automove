@@ -1,0 +1,14 @@
+{
+  "commands.automove.disable": "تعطيل التشغيل التلقائي",
+  "commands.automove.enable": "تفعيل التشغيل التلقائي",
+  "config.automove.alwaysSprint": "الركض دائماً",
+  "config.automove.alwaysSprint.description": "الركض دائماً بينما يكون التشغيل التلقائي نشطاً",
+  "config.automove.autoJump.description": "تفعيل القفز التلقائي بينما يكون التشغيل التلقائي نشطاً",
+  "config.automove.general": "عام",
+  "config.automove.persistAutoMove": "استمرار التشغيل التلقائي",
+  "config.automove.persistAutoMove.description": "الحفاظ على تبديل التشغيل التلقائي عبر الأبعاد والخوادم وإعادة الظهور",
+  "config.automove.showMessage": "إظهار رسالة",
+  "config.automove.showMessage.description": "إظهار رسالة عند تبديل التشغيل التلقائي",
+  "key.automove.toggle": "تبديل التشغيل التلقائي",
+  "title.automove.config": "AutoMove"
+}

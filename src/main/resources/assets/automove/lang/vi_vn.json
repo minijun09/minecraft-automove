@@ -1,0 +1,14 @@
+{
+  "commands.automove.disable": "Đang hủy kích hoạt Chạy tự động",
+  "commands.automove.enable": "Đang kích hoạt Chạy tự động",
+  "config.automove.alwaysSprint": "Luôn chạy nước rút",
+  "config.automove.alwaysSprint.description": "Luôn chạy nước rút khi Chạy tự động hoạt động",
+  "config.automove.autoJump.description": "Bật Nhảy tự động khi Chạy tự động hoạt động",
+  "config.automove.general": "Cài đặt chung",
+  "config.automove.persistAutoMove": "Giữ Chạy tự động",
+  "config.automove.persistAutoMove.description": "Giữ trạng thái Chạy tự động khi chuyển chiều, máy chủ và hồi sinh",
+  "config.automove.showMessage": "Hiển thị tin nhắn",
+  "config.automove.showMessage.description": "Hiển thị tin nhắn khi bật/tắt Chạy tự động",
+  "key.automove.toggle": "Bật/Tắt Chạy tự động",
+  "title.automove.config": "AutoMove"
+}

@@ -1,0 +1,14 @@
+{
+  "commands.automove.disable": "Απενεργοποίηση Αυτόματη τρέξη",
+  "commands.automove.enable": "Ενεργοποίηση Αυτόματη τρέξη",
+  "config.automove.alwaysSprint": "Πάντα Τρέξιμο",
+  "config.automove.alwaysSprint.description": "Τρέξε πάντα ενώ το Αυτόματο-Τρέξιμο είναι ενεργό",
+  "config.automove.autoJump.description": "Ενεργοποίησε το Αυτόματο-Άλμα ενώ το Αυτόματο-Τρέξιμο είναι ενεργό",
+  "config.automove.general": "Γενικά",
+  "config.automove.persistAutoMove": "Διατήρηση Αυτόματου-Τρέξιματος",
+  "config.automove.persistAutoMove.description": "Κράτησε το Αυτόματο-Τρέξιμο ενεργοποιημένο σε όλες τις διαστάσεις, servers και αναγέννηση",
+  "config.automove.showMessage": "Δείξε μήνυμα",
+  "config.automove.showMessage.description": "Δείξε μήνυμα όταν το Αυτόματο-Τρέξιμο ενεργοποιείται",
+  "key.automove.toggle": "Εναλλαγή Αυτόματου-Τρέξιματος",
+  "title.automove.config": "AutoMove"
+}

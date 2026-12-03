@@ -1,33 +1,38 @@
 {
-	"schemaVersion": 1,
-	"id": "autorun",
-	"version": "${mod_version}",
-	"name": "Auto-Run",
-	"description": "Hands-free walking and sprinting",
-	"authors": [
-		"Emonadeo"
-	],
-	"contact": {
-		"homepage": "https://github.com/Emonadeo",
-		"sources": "https://github.com/Emonadeo/AutoRun"
-	},
-	"license": "CC0-1.0",
-	"icon": "assets/autorun/icon.png",
-	"environment": "client",
-	"entrypoints": {
-		"client": [ "com.emonadeo.autorun.AutoRunMod" ],
-		"modmenu": [ "com.emonadeo.autorun.AutoRunModMenu" ]
-	},
-	"mixins": [
-		{
-			"config": "autorun.client.mixins.json",
-			"environment": "client"
-		}
-	],
-	"depends": {
-		"fabricloader": ">=0.15.11",
-		"minecraft": "~1.21",
-		"java": ">=21",
-		"fabric-api": "*"
-	}
+  "schemaVersion": 1,
+  "id": "automove",
+  "version": "${mod_version}",
+  "name": "AutoMove",
+  "description": "Hands-free walking and sprinting",
+  "authors": [
+    "Emonadeo"
+  ],
+  "contact": {
+    "homepage": "https://github.com/minijun09/minecraft-automove",
+    "sources": "https://github.com/minijun09/minecraft-automove",
+    "issues": "https://github.com/minijun09/minecraft-automove/issues"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/automove/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.emonadeo.automove.AutoMoveMod"
+    ],
+    "modmenu": [
+      "com.emonadeo.automove.AutoMoveModMenu"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "automove.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
 }
