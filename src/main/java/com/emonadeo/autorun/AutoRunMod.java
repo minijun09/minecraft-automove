@@ -57,7 +57,10 @@ public class AutoRunMod implements ClientModInitializer {
 		));
 
 		ClientTickEvents.END_CLIENT_TICK.register(client -> {
-			while (keyBinding.consumeClick() && client.level != null) {
+			while (keyBinding.consumeClick()) {
+				if (client.level == null || client.player == null) {
+					continue;
+				}
 				if (forward || backward || left || right) {
 					disableAutoRun(client);
 				} else {
@@ -95,7 +98,7 @@ public class AutoRunMod implements ClientModInitializer {
 
 	private static void enableAutoRun(Minecraft client) {
 		if (showMessage) {
-			client.player.displayClientMessage(Component.literal("Activating Auto-Run"), false);
+			client.player.displayClientMessage(Component.translatable("commands.autorun.enable"), true);
 		}
 
 		if (toggleAutoJump) {
@@ -129,8 +132,12 @@ public class AutoRunMod implements ClientModInitializer {
 	}
 
 	private static void disableAutoRun(Minecraft client) {
-		if (showMessage) {
-			client.player.displayClientMessage(Component.literal("Deactivating Auto-Run"), false);
+		if (!(forward || backward || left || right)) {
+			return;
+		}
+		activating = false;
+		if (showMessage && client.player != null) {
+			client.player.displayClientMessage(Component.translatable("commands.autorun.disable"), true);
 		}
 
 		forward = false;
@@ -154,9 +161,9 @@ public class AutoRunMod implements ClientModInitializer {
 			}
 			cfg.load(new FileInputStream(file));
 			alwaysSprint = Boolean.parseBoolean(cfg.getProperty("alwaysSprint", "false"));
-			persistAutoRun = Boolean.parseBoolean(cfg.getProperty("persistAutoRun", "false"));
+			persistAutoRun = Boolean.parseBoolean(cfg.getProperty("persistAutoRun", cfg.getProperty("togglePersistAutoRun", "false")));
 			showMessage = Boolean.parseBoolean(cfg.getProperty("showMessage", "true"));
-			toggleAutoJump = Boolean.parseBoolean(cfg.getProperty("toggleAutoJump", "true"));
+			toggleAutoJump = Boolean.parseBoolean(cfg.getProperty("autoJump", cfg.getProperty("toggleAutoJump", "true")));
 		} catch (IOException e) {
 			e.printStackTrace();
 		}
@@ -168,7 +175,7 @@ public class AutoRunMod implements ClientModInitializer {
 			fos.write(("alwaysSprint=" + alwaysSprint + "\n").getBytes());
 			fos.write(("persistAutoRun=" + persistAutoRun + "\n").getBytes());
 			fos.write(("showMessage=" + showMessage + "\n").getBytes());
-			fos.write(("toggleAutoJump=" + toggleAutoJump + "\n").getBytes());
+			fos.write(("autoJump=" + toggleAutoJump + "\n").getBytes());
 			fos.close();
 		} catch (IOException e) {
 			e.printStackTrace();
