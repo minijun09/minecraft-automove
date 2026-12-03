@@ -25,7 +25,7 @@ Install these mods alongside AutoMove.
 ### Cross-version support
 
 When a new Minecraft update drops, most of the times this mod “just works”.
-For example `automove-mc1.21.2-v1.1.0.jar` also works in 1.21.3 and 1.21.4.
+For example `automove-mc1.21.2-v1.1.0-fork1.jar` also works in 1.21.3 and 1.21.4.
 
 Consider `mc1.21.2` in the tag as the minimum Minecraft version. Check the [AutoMove releases](https://github.com/minijun09/minecraft-automove/releases) for supported Minecraft versions.
 
