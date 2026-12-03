@@ -22,11 +22,33 @@ public class AutoRunModMenu implements ModMenuApi, ConfigScreenFactory<Screen> {
 
         ConfigEntryBuilder entryBuilder = builder.entryBuilder();
         ConfigCategory general = builder.getOrCreateCategory(new TranslatableText("config." + AutoRun.MODID + ".general"));
-        general.addEntry(entryBuilder.startIntField(new TranslatableText("config." + AutoRun.MODID + ".delayBuffer"), AutoRun.getDelayBuffer())
-            .setDefaultValue(20)
-            .setTooltip(new TranslatableText("config." + AutoRun.MODID + ".delayBuffer.description"))
-            .setSaveConsumer(AutoRun::setDelayBuffer)
-            .build());
+        general.addEntry(entryBuilder
+                .startBooleanToggle(new TranslatableText("config.autorun.alwaysSprint"), AutoRun.configSprint)
+                .setDefaultValue(false)
+                .setTooltip(new TranslatableText("config.autorun.alwaysSprint.description"))
+                .setSaveConsumer(value -> AutoRun.configSprint = value)
+                .build());
+
+        general.addEntry(entryBuilder
+                .startBooleanToggle(new TranslatableText("config.autorun.persistAutoRun"), AutoRun.configPersistAutoRun)
+                .setDefaultValue(false)
+                .setTooltip(new TranslatableText("config.autorun.persistAutoRun.description"))
+                .setSaveConsumer(value -> AutoRun.configPersistAutoRun = value)
+                .build());
+
+        general.addEntry(entryBuilder
+                .startBooleanToggle(new TranslatableText("config.autorun.showMessage"), AutoRun.configShowMessage)
+                .setDefaultValue(true)
+                .setTooltip(new TranslatableText("config.autorun.showMessage.description"))
+                .setSaveConsumer(value -> AutoRun.configShowMessage = value)
+                .build());
+
+        general.addEntry(entryBuilder
+                .startBooleanToggle(new TranslatableText("options.autoJump"), AutoRun.configAutoJump)
+                .setDefaultValue(true)
+                .setTooltip(new TranslatableText("config.autorun.autoJump.description"))
+                .setSaveConsumer(value -> AutoRun.configAutoJump = value)
+                .build());
 
         return builder.setSavingRunnable(() -> {
             AutoRun.saveConfig(AutoRun.CFG_FILE);
