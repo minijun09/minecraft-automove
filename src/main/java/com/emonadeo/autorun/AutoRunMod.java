@@ -52,7 +52,7 @@ public class AutoRunMod implements ClientModInitializer {
 		keyBinding = KeyBindingHelper.registerKeyBinding(new KeyMapping(
 				"key.autorun.toggle",
 				InputConstants.Type.KEYSYM,
-				GLFW.GLFW_KEY_O, // Default to 'o'
+				GLFW.GLFW_KEY_V, // Default to 'v'
 				"key.categories.movement" // Append movement category
 		));
 
