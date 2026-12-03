@@ -15,7 +15,7 @@ See <https://docs.fabricmc.net/players/installing-mods> on how to install mods.
 Install these mods alongside AutoMove.
 
 - [Fabric API](https://modrinth.com/mod/fabric-api) **required**
-- [Mod Menu](https://modrinth.com/mod/modmenu)
+- [Mod Menu](https://modrinth.com/mod/modmenu) **optional**
 - [Cloth Config API](https://modrinth.com/mod/cloth-config) **optional**
 
 > [!IMPORTANT]
