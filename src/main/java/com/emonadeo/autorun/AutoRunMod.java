@@ -171,9 +171,9 @@ public class AutoRunMod implements ClientModInitializer {
 			}
 			cfg.load(new FileInputStream(file));
 			configSprint = Boolean.parseBoolean(cfg.getProperty("alwaysSprint", "false"));
-			configPersistAutoRun = Boolean.parseBoolean(cfg.getProperty("persistAutoRun", "false"));
+			configPersistAutoRun = Boolean.parseBoolean(cfg.getProperty("persistAutoRun", cfg.getProperty("togglePersistAutoRun", "false")));
 			configShowMessage = Boolean.parseBoolean(cfg.getProperty("showMessage", "true"));
-			configAutoJump = Boolean.parseBoolean(cfg.getProperty("autoJump", "true"));
+			configAutoJump = Boolean.parseBoolean(cfg.getProperty("autoJump", cfg.getProperty("toggleAutoJump", "true")));
 		} catch (IOException e) {
 			e.printStackTrace();
 		}
