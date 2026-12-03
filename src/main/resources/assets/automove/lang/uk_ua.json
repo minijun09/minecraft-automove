@@ -1,0 +1,14 @@
+{
+  "commands.automove.disable": "Деактивація автозапуску",
+  "commands.automove.enable": "Активація автозапуску",
+  "config.automove.alwaysSprint": "Завжди спринт",
+  "config.automove.alwaysSprint.description": "Завжди спринтити при активному авто-бігу",
+  "config.automove.autoJump.description": "Включити авто-стрибок при активному авто-бігу",
+  "config.automove.general": "Основне",
+  "config.automove.persistAutoMove": "Зберігати авто-біг",
+  "config.automove.persistAutoMove.description": "Зберігати авто-біг при зміні вимірів, серверів та відродження",
+  "config.automove.showMessage": "Показувати повідомлення",
+  "config.automove.showMessage.description": "Показувати повідомлення при перемиканні авто-бігу",
+  "key.automove.toggle": "Перемикати авто-біг",
+  "title.automove.config": "AutoMove"
+}
