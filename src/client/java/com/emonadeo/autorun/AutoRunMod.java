@@ -41,9 +41,9 @@ public class AutoRunMod implements ClientModInitializer {
 		AutoRunMod.delayBuffer = 20;
 		AutoRunMod.toggleAutoJump = true;
 		AutoRunMod.keyBinding = KeyBindingHelper
-				.registerKeyBinding(new KeyBinding("key.autorun.toggle", InputUtil.Type.KEYSYM, GLFW.GLFW_KEY_O, // Default
+				.registerKeyBinding(new KeyBinding("key.autorun.toggle", InputUtil.Type.KEYSYM, GLFW.GLFW_KEY_V, // Default
 																													// to
-																													// 'o'
+																													// 'v'
 						"key.categories.movement" // Append movement category
 				));
 
