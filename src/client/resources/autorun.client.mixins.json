@@ -1,11 +1,12 @@
 {
-	"required": true,
-	"package": "com.emonadeo.autorun.mixin.client",
-	"compatibilityLevel": "JAVA_21",
-	"client": [
-		"AutoRunMixin"
-	],
-	"injectors": {
-		"defaultRequire": 1
-	}
+  "required": true,
+  "package": "com.emonadeo.autorun.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "AutoRunMixin",
+    "AutoRunSprintMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
 }
