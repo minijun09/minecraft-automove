@@ -23,26 +23,32 @@ public class AutoRunModMenu implements ModMenuApi, ConfigScreenFactory<Screen> {
         ConfigEntryBuilder entryBuilder = builder.entryBuilder();
         ConfigCategory general = builder.getOrCreateCategory(Text.translatable("config." + AutoRunMod.MODID + ".general"));
 
-        // Toogle Auto-Jump
-        general.addEntry(entryBuilder.startBooleanToggle(Text.translatable("config." + AutoRunMod.MODID + ".toggleAutoJump"), AutoRunMod.isToggleAutoJump())
-                .setDefaultValue(true)
-                .setTooltip(Text.translatable("config." + AutoRunMod.MODID + ".toggleAutoJump.description"))
-                .setSaveConsumer(AutoRunMod::setToggleAutoJump)
-                .build());
-
-        // Toogle run on start
-        general.addEntry(entryBuilder.startBooleanToggle(Text.translatable("config." + AutoRunMod.MODID + ".togglePersistAutoRun"), AutoRunMod.isPersistAutoRun())
+        general.addEntry(entryBuilder
+                .startBooleanToggle(Text.translatable("config.autorun.alwaysSprint"), AutoRunMod.configSprint)
                 .setDefaultValue(false)
-                .setTooltip(Text.translatable("config." + AutoRunMod.MODID + ".togglePersistAutoRun.description"))
-                .setSaveConsumer(AutoRunMod::setPersistAutoRun)
+                .setTooltip(Text.translatable("config.autorun.alwaysSprint.description"))
+                .setSaveConsumer(value -> AutoRunMod.configSprint = value)
                 .build());
 
+        general.addEntry(entryBuilder
+                .startBooleanToggle(Text.translatable("config.autorun.persistAutoRun"), AutoRunMod.configPersistAutoRun)
+                .setDefaultValue(false)
+                .setTooltip(Text.translatable("config.autorun.persistAutoRun.description"))
+                .setSaveConsumer(value -> AutoRunMod.configPersistAutoRun = value)
+                .build());
 
-        // Delay Buffer
-        general.addEntry(entryBuilder.startIntField(Text.translatable("config." + AutoRunMod.MODID + ".delayBuffer"), AutoRunMod.getDelayBuffer())
-                .setDefaultValue(20)
-                .setTooltip(Text.translatable("config." + AutoRunMod.MODID + ".delayBuffer.description"))
-                .setSaveConsumer(AutoRunMod::setDelayBuffer)
+        general.addEntry(entryBuilder
+                .startBooleanToggle(Text.translatable("config.autorun.showMessage"), AutoRunMod.configShowMessage)
+                .setDefaultValue(true)
+                .setTooltip(Text.translatable("config.autorun.showMessage.description"))
+                .setSaveConsumer(value -> AutoRunMod.configShowMessage = value)
+                .build());
+
+        general.addEntry(entryBuilder
+                .startBooleanToggle(Text.translatable("options.autoJump"), AutoRunMod.configAutoJump)
+                .setDefaultValue(true)
+                .setTooltip(Text.translatable("config.autorun.autoJump.description"))
+                .setSaveConsumer(value -> AutoRunMod.configAutoJump = value)
                 .build());
 
         return builder.setSavingRunnable(() -> {

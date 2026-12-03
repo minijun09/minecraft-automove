@@ -1,183 +1,169 @@
 package com.emonadeo.autorun;
 
-import net.fabricmc.api.ClientModInitializer;
-import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientEntityEvents;
-import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
-import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
-import net.fabricmc.loader.api.FabricLoader;
-import net.minecraft.client.MinecraftClient;
-import net.minecraft.client.network.ClientPlayerEntity;
-import net.minecraft.client.option.KeyBinding;
-import net.minecraft.client.util.InputUtil;
-import org.lwjgl.glfw.GLFW;
-
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.IOException;
-import java.util.Arrays;
-import java.util.HashSet;
+import java.util.EnumSet;
 import java.util.Properties;
 import java.util.Set;
-import java.util.stream.Collectors;
+
+import net.fabricmc.api.ClientModInitializer;
+import net.fabricmc.loader.api.FabricLoader;
+import net.minecraft.client.MinecraftClient;
+import net.minecraft.client.util.InputUtil;
+import org.lwjgl.glfw.GLFW;
+import net.minecraft.client.option.KeyBinding;
+import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
+import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
+import net.minecraft.text.Text;
 
 public class AutoRunMod implements ClientModInitializer {
-
     public static final String MODID = "autorun";
     public static final File CFG_FILE = new File(FabricLoader.getInstance().getConfigDir().toFile(),
             "autorun.properties");
 
-    private static KeyBinding keyBinding;
-    private static Set<MovementDirection> toggled;
-    private static long timeActivated;
-    private static int delayBuffer;
+    public static boolean configSprint = false;
+    public static boolean configPersistAutoRun = false;
+    public static boolean configShowMessage = true;
+    public static boolean configAutoJump = true;
 
+    private static KeyBinding keyBinding;
+    private static final Set<MovementDirection> toggled = EnumSet.noneOf(MovementDirection.class);
+    private static boolean activating;
+    private static boolean sprintAtActivation;
     private static boolean originalAutoJumpSetting;
-    private static boolean toggleAutoJump;
-    private static boolean togglePersistAutoRun;
+    private static boolean autoJumpOverridden;
+    private static Object previousWorld;
+    private static Object previousPlayer;
 
     @Override
     public void onInitializeClient() {
-        AutoRunMod.toggled = new HashSet<>();
-        AutoRunMod.timeActivated = -1;
-        AutoRunMod.delayBuffer = 20;
-        AutoRunMod.toggleAutoJump = true;
-        AutoRunMod.togglePersistAutoRun = false;
+        loadConfig(CFG_FILE);
+        saveConfig(CFG_FILE);
         AutoRunMod.keyBinding = KeyBindingHelper.registerKeyBinding(new KeyBinding(
                 "key.autorun.toggle",
                 InputUtil.Type.KEYSYM,
                 GLFW.GLFW_KEY_V, // Default to 'v'
                 "key.categories.movement" // Append movement category
         ));
-
-        loadConfig(CFG_FILE);
-
-        ClientTickEvents.END_CLIENT_TICK.register(client -> {
-            if (client.world != null && keyBinding.wasPressed()) {
-                boolean activating = toggled.isEmpty();
-
-                if (!activating) {
-                    // Deactivating by pressing AutoRun key
-                    toggled.clear();
-                    restoreAutoJump(client);
-                } else {
-                    // Activating
-                    Set<MovementDirection> pressedDirections = Arrays.stream(MovementDirection.values())
-                            .filter(dir -> dir.getKeyBinding(client).isPressed()).collect(Collectors.toSet());
-
-                    if (!pressedDirections.isEmpty()) {
-                        // Activate pressed directions
-                        toggled.addAll(pressedDirections);
-                    } else {
-                        // Activate forward by default
-                        toggled.add(MovementDirection.FORWARD);
-                    }
-
-                    timeActivated = client.world.getTime();
-                    enableAutoJump(client);
-                }
-            }
-
-            if (timeActivated != -1 && client.world != null
-                    && client.world.getTime() - timeActivated >= delayBuffer) {
-                x: for (MovementDirection dir : toggled) {
-                    for (KeyBinding terminator : dir.getTerminators(client)) {
-                        if (terminator.isPressed()) {
-                            // Deactivating by pressing movement key
-                            toggled.clear();
-                            timeActivated = -1;
-                            restoreAutoJump(client);
-                            break x;
-                        }
-                    }
-                }
-            }
-        });
-
-        ClientEntityEvents.ENTITY_UNLOAD.register((entity, clientWorld) -> {
-            if (entity instanceof ClientPlayerEntity) {
-                if (!togglePersistAutoRun) {
-                    toggled.clear();
-                    restoreAutoJump(MinecraftClient.getInstance());
-                }
-            }
-        });
+        ClientTickEvents.END_CLIENT_TICK.register(AutoRunMod::tick);
     }
 
-    public static void enableAutoJump(MinecraftClient client) {
-        if (!toggleAutoJump)
+    private static void tick(MinecraftClient client) {
+        // Works on legacy Fabric versions that predate entity-unload callbacks.
+        if (previousWorld != client.world || previousPlayer != client.player) {
+            if (!configPersistAutoRun && !toggled.isEmpty()) {
+                deactivateAutoRun(client);
+            }
+            previousWorld = client.world;
+            previousPlayer = client.player;
+            activating = false;
+        }
+
+        while (keyBinding.wasPressed()) {
+            if (client.world == null || client.player == null) {
+                continue;
+            }
+            if (toggled.isEmpty()) {
+                activateAutoRun(client);
+            } else {
+                deactivateAutoRun(client);
+            }
+        }
+        if (client.world == null || client.player == null || toggled.isEmpty()) {
             return;
+        }
 
-        originalAutoJumpSetting = client.options.getAutoJump().getValue();
-
-        client.options.getAutoJump().setValue(true);
-        client.options.sendClientSettings();
-    }
-
-    public static void restoreAutoJump(MinecraftClient client) {
-        if (!toggleAutoJump)
+        // Wait for the activation inputs to be released, rather than an arbitrary delay.
+        if (activating) {
+            activating = toggled.stream().anyMatch(dir -> dir.getKeyBinding(client).isPressed());
             return;
-
-        client.options.getAutoJump().setValue(originalAutoJumpSetting);
-        client.options.sendClientSettings();
-    }
-
-    public static void loadConfig(File file) {
-        try {
-            Properties cfg = new Properties();
-            if (!file.exists()) {
-                saveConfig(file);
+        }
+        for (MovementDirection dir : toggled) {
+            if (dir.getTerminators(client).stream().anyMatch(KeyBinding::isPressed)) {
+                deactivateAutoRun(client);
+                return;
             }
-            cfg.load(new FileInputStream(file));
-            delayBuffer = Integer.parseInt(cfg.getProperty("delayBuffer", "20"));
-            toggleAutoJump = Boolean.parseBoolean(cfg.getProperty("toggleAutoJump", "true"));
-            togglePersistAutoRun = Boolean.parseBoolean(cfg.getProperty("togglePersistAutoRun", "false"));
-
-            // Re-save so that new properties will appear in old config files
-            saveConfig(file);
-        } catch (IOException e) {
-            e.printStackTrace();
         }
     }
 
-    public static void saveConfig(File file) {
-        try {
-            FileOutputStream fos = new FileOutputStream(file, false);
-            fos.write(("delayBuffer=" + delayBuffer + "\n").getBytes());
-            fos.write(("toggleAutoJump=" + toggleAutoJump + "\n").getBytes());
-            fos.write(("togglePersistAutoRun=" + togglePersistAutoRun + "\n").getBytes());
-            fos.close();
-        } catch (IOException e) {
-            e.printStackTrace();
+    private static void activateAutoRun(MinecraftClient client) {
+        for (MovementDirection dir : MovementDirection.values()) {
+            if (dir.getKeyBinding(client).isPressed()) {
+                toggled.add(dir);
+            }
         }
+        if (toggled.isEmpty()) {
+            toggled.add(MovementDirection.FORWARD);
+        }
+        activating = true;
+        sprintAtActivation = client.player.isSprinting();
+        if (configAutoJump) {
+            originalAutoJumpSetting = client.options.getAutoJump().getValue();
+            autoJumpOverridden = true;
+            client.options.getAutoJump().setValue(true);
+            client.options.sendClientSettings();
+        }
+        showMessage(client, "commands.autorun.enable");
+    }
+
+    private static void deactivateAutoRun(MinecraftClient client) {
+        boolean wasActive = !toggled.isEmpty();
+        toggled.clear();
+        activating = false;
+        sprintAtActivation = false;
+        if (autoJumpOverridden) {
+            client.options.getAutoJump().setValue(originalAutoJumpSetting);
+            client.options.sendClientSettings();
+            autoJumpOverridden = false;
+        }
+        if (wasActive) {
+            showMessage(client, "commands.autorun.disable");
+        }
+    }
+
+    private static void showMessage(MinecraftClient client, String key) {
+        if (configShowMessage && client.player != null) {
+            client.inGameHud.setOverlayMessage(Text.translatable(key), false);
+        }
+    }
+
+    public static boolean shouldSprint() {
+        return !toggled.isEmpty() && (configSprint || sprintAtActivation);
     }
 
     public static Set<MovementDirection> getToggled() {
         return toggled;
     }
 
-    public static int getDelayBuffer() {
-        return delayBuffer;
+    public static void loadConfig(File file) {
+        Properties cfg = new Properties();
+        if (file.exists()) {
+            try (FileInputStream input = new FileInputStream(file)) {
+                cfg.load(input);
+            } catch (IOException e) {
+                e.printStackTrace();
+            }
+        }
+        configSprint = Boolean.parseBoolean(cfg.getProperty("alwaysSprint", "false"));
+        configPersistAutoRun = Boolean.parseBoolean(cfg.getProperty("persistAutoRun",
+                cfg.getProperty("togglePersistAutoRun", "false")));
+        configShowMessage = Boolean.parseBoolean(cfg.getProperty("showMessage", "true"));
+        configAutoJump = Boolean.parseBoolean(cfg.getProperty("autoJump",
+                cfg.getProperty("toggleAutoJump", "true")));
     }
 
-    public static void setDelayBuffer(int delayBuffer) {
-        AutoRunMod.delayBuffer = delayBuffer;
+    public static void saveConfig(File file) {
+        Properties cfg = new Properties();
+        cfg.setProperty("alwaysSprint", Boolean.toString(configSprint));
+        cfg.setProperty("persistAutoRun", Boolean.toString(configPersistAutoRun));
+        cfg.setProperty("showMessage", Boolean.toString(configShowMessage));
+        cfg.setProperty("autoJump", Boolean.toString(configAutoJump));
+        try (FileOutputStream output = new FileOutputStream(file)) {
+            cfg.store(output, "Auto-Run configuration");
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
     }
-
-    public static boolean isToggleAutoJump() {
-        return toggleAutoJump;
-    }
-
-    public static void setToggleAutoJump(boolean toggleAutoJump) {
-        AutoRunMod.toggleAutoJump = toggleAutoJump;
-    }
-
-    public static boolean isPersistAutoRun() {
-        return togglePersistAutoRun;
-    }
-
-    public static void setPersistAutoRun(boolean togglePersistAutoRun) {
-        AutoRunMod.togglePersistAutoRun = togglePersistAutoRun;
-    }
-
 }
