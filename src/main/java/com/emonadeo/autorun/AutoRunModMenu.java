@@ -29,48 +29,38 @@ public class AutoRunModMenu implements ModMenuApi, ConfigScreenFactory<Screen> {
 		// Always Sprint
 		general.addEntry(entryBuilder
 				.startBooleanToggle(
-						Component.translatable(
-								"config." + AutoRunMod.MODID + ".alwaysSprint"),
+						Component.translatable("config." + AutoRunMod.MODID + ".alwaysSprint"),
 						AutoRunMod.alwaysSprint)
 				.setDefaultValue(false)
-				.setTooltip(Component.translatable(
-						"config." + AutoRunMod.MODID + ".alwaysSprint"))
+				.setTooltip(Component.translatable("config." + AutoRunMod.MODID + ".alwaysSprint.description"))
 				.setSaveConsumer((value) -> AutoRunMod.alwaysSprint = value)
 				.build());
 
 		// Persist Auto-Run
 		general.addEntry(entryBuilder
 				.startBooleanToggle(
-						Component.translatable(
-								"config." + AutoRunMod.MODID + ".persistAutoRun"),
+						Component.translatable("config." + AutoRunMod.MODID + ".persistAutoRun"),
 						AutoRunMod.persistAutoRun)
 				.setDefaultValue(false)
-				.setTooltip(Component.translatable(
-						"config." + AutoRunMod.MODID + ".persistAutoRun.description"))
+				.setTooltip(Component.translatable("config." + AutoRunMod.MODID + ".persistAutoRun.description"))
 				.setSaveConsumer((value) -> AutoRunMod.persistAutoRun = value)
 				.build());
 
 		// Show Message
 		general.addEntry(entryBuilder
 				.startBooleanToggle(
-						Component.translatable(
-								"config." + AutoRunMod.MODID + ".showMessage"),
+						Component.translatable("config." + AutoRunMod.MODID + ".showMessage"),
 						AutoRunMod.showMessage)
 				.setDefaultValue(true)
-				.setTooltip(Component.translatable(
-						"config." + AutoRunMod.MODID + ".showMessage.description"))
+				.setTooltip(Component.translatable("config." + AutoRunMod.MODID + ".showMessage.description"))
 				.setSaveConsumer((value) -> AutoRunMod.showMessage = value)
 				.build());
 
 		// Toggle Auto-Jump
 		general.addEntry(entryBuilder
-				.startBooleanToggle(
-						Component.translatable(
-								"config." + AutoRunMod.MODID + ".toggleAutoJump"),
-						AutoRunMod.toggleAutoJump)
+				.startBooleanToggle(Component.translatable("options.autoJump"), AutoRunMod.toggleAutoJump)
 				.setDefaultValue(true)
-				.setTooltip(Component.translatable(
-						"config." + AutoRunMod.MODID + ".toggleAutoJump.description"))
+				.setTooltip(Component.translatable("config." + AutoRunMod.MODID + ".autoJump.description"))
 				.setSaveConsumer((value) -> AutoRunMod.toggleAutoJump = value)
 				.build());
 
