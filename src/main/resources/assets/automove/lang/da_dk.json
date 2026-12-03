@@ -1,0 +1,14 @@
+{
+  "commands.automove.disable": "Deaktiverer Automatisk løb",
+  "commands.automove.enable": "Aktiverer Automatisk løb",
+  "config.automove.alwaysSprint": "Altid sprint",
+  "config.automove.alwaysSprint.description": "Sprint altid når Automatisk løb er aktivt",
+  "config.automove.autoJump.description": "Aktivér Automatisk hop når Automatisk løb er aktivt",
+  "config.automove.general": "Generelt",
+  "config.automove.persistAutoMove": "Behold Automatisk løb",
+  "config.automove.persistAutoMove.description": "Behold Automatisk løb aktivt på tværs af dimensioner, servere og respawns",
+  "config.automove.showMessage": "Vis besked",
+  "config.automove.showMessage.description": "Vis en besked når Automatisk løb skiftes",
+  "key.automove.toggle": "Skift Automatisk løb",
+  "title.automove.config": "AutoMove"
+}
