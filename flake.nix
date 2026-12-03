@@ -17,7 +17,7 @@
       in
       {
         devShells.default = pkgs.mkShell {
-          name = "autorun";
+          name = "automove";
           packages = [
             pkgs.jdk21
             pkgs.jdt-language-server

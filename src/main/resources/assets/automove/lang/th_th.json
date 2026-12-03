@@ -1,0 +1,14 @@
+{
+  "commands.automove.disable": "กำลังปิดใช้งาน วิ่งอัตโนมัติ",
+  "commands.automove.enable": "กำลังเปิดใช้งาน วิ่งอัตโนมัติ",
+  "config.automove.alwaysSprint": "วิ่งแบบเร่งด้วยการวิ่งเข้า",
+  "config.automove.alwaysSprint.description": "วิ่งแบบเร่งด้วยการวิ่งเข้าเมื่อวิ่งโดยอัตโนมัติทำงาน",
+  "config.automove.autoJump.description": "เปิดใช้การกระโดดโดยอัตโนมัติเมื่อวิ่งโดยอัตโนมัติทำงาน",
+  "config.automove.general": "ทั่วไป",
+  "config.automove.persistAutoMove": "รักษาการวิ่งโดยอัตโนมัติ",
+  "config.automove.persistAutoMove.description": "รักษาสถานะการวิ่งโดยอัตโนมัติในเมื่อเปลี่ยนมิติ เซิร์ฟเวอร์ และการฟื้นตัว",
+  "config.automove.showMessage": "แสดงข้อความ",
+  "config.automove.showMessage.description": "แสดงข้อความเมื่อสลับการวิ่งโดยอัตโนมัติ",
+  "key.automove.toggle": "สลับการวิ่งโดยอัตโนมัติ",
+  "title.automove.config": "AutoMove"
+}
