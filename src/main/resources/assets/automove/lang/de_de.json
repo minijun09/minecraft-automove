@@ -1,0 +1,14 @@
+{
+  "commands.automove.disable": "Deaktiviere automatisches Laufen",
+  "commands.automove.enable": "Aktiviere automatisches Laufen",
+  "config.automove.alwaysSprint": "Automatisch sprinten",
+  "config.automove.alwaysSprint.description": "Beim automatischen Laufen automatisch sprinten",
+  "config.automove.autoJump.description": "Beim automatischen Laufen automatisch springen",
+  "config.automove.general": "Allgemein",
+  "config.automove.persistAutoMove": "Automatisches Laufen beibehalten",
+  "config.automove.persistAutoMove.description": "Behalte automatisches Laufen zwischen Dimensionen, Servern und Respawns aktiv",
+  "config.automove.showMessage": "Nachricht anzeigen",
+  "config.automove.showMessage.description": "Zeige eine Nachricht beim Umschalten vom automatischen Laufen",
+  "key.automove.toggle": "Automatisch laufen",
+  "title.automove.config": "AutoMove"
+}
