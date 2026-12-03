@@ -1,0 +1,14 @@
+{
+  "commands.automove.disable": "Deaktywowanie automatycznego biegu",
+  "commands.automove.enable": "Aktywowanie automatycznego biegu",
+  "config.automove.alwaysSprint": "Zawsze biegaj",
+  "config.automove.alwaysSprint.description": "Zawsze biegaj, gdy auto-bieg jest aktywny",
+  "config.automove.autoJump.description": "Włącz auto-skok, gdy auto-bieg jest aktywny",
+  "config.automove.general": "Ogólne",
+  "config.automove.persistAutoMove": "Zachowaj auto-bieg",
+  "config.automove.persistAutoMove.description": "Zachowaj auto-bieg podczas zmiany wymiarów, serwerów i odrodzenia",
+  "config.automove.showMessage": "Pokaż wiadomość",
+  "config.automove.showMessage.description": "Pokaż wiadomość, gdy auto-bieg jest przełączany",
+  "key.automove.toggle": "Przełącz auto-bieg",
+  "title.automove.config": "AutoMove"
+}

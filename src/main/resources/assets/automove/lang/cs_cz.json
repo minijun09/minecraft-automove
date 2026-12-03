@@ -1,0 +1,14 @@
+{
+  "commands.automove.disable": "Deaktivace automatického běhu",
+  "commands.automove.enable": "Aktivace automatického běhu",
+  "config.automove.alwaysSprint": "Vždy sprint",
+  "config.automove.alwaysSprint.description": "Vždy sprintovat, když je auto-běh aktivní",
+  "config.automove.autoJump.description": "Povolit auto-skok, když je auto-běh aktivní",
+  "config.automove.general": "Obecné",
+  "config.automove.persistAutoMove": "Zachovat auto-běh",
+  "config.automove.persistAutoMove.description": "Zachovejte auto-běh při změně dimenzí, serverů a zmrtvýchvstání",
+  "config.automove.showMessage": "Zobrazit zprávu",
+  "config.automove.showMessage.description": "Zobrazit zprávu, když je auto-běh přepnut",
+  "key.automove.toggle": "Přepnout auto-běh",
+  "title.automove.config": "AutoMove"
+}
