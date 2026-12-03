@@ -1,0 +1,14 @@
+{
+  "commands.automove.disable": "Desativando a corrida automática",
+  "commands.automove.enable": "Ativando a corrida automática",
+  "config.automove.alwaysSprint": "Sempre correr",
+  "config.automove.alwaysSprint.description": "Sempre correr enquanto a corrida automática estiver ativa",
+  "config.automove.autoJump.description": "Ativar salto automático enquanto a corrida automática estiver ativa",
+  "config.automove.general": "Geral",
+  "config.automove.persistAutoMove": "Persistir corrida automática",
+  "config.automove.persistAutoMove.description": "Manter a corrida automática ativada entre dimensões, servidores e reaparecimentos",
+  "config.automove.showMessage": "Mostrar mensagem",
+  "config.automove.showMessage.description": "Mostrar uma mensagem quando a corrida automática for alternada",
+  "key.automove.toggle": "Alternar corrida automática",
+  "title.automove.config": "AutoMove"
+}

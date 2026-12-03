@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.emonadeo.automove.mixin.client",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "AutoMoveMixin",
+    "AutoMoveSprintMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
