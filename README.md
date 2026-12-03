@@ -1,25 +1,62 @@
-# Auto Run
+# Auto-Run
+
+Hands-free walking and sprinting in Minecraft
+
+forked by [emonadeo/autorun](https://github.com/emonadeo/autorun)
 
 ## Installation
 
-Download the JAR and place it into your .minecraft/mods folder. If it doesn't exist create it.
+You can download the Auto-Run mod on [GitHub](https://github.com/minijun09/minecraft-automove/releases).
+
+See <https://docs.fabricmc.net/players/installing-mods> on how to install mods.
+
+### Dependencies
+
+Install these mods alongside Auto-Run.
+
+- [Fabric API](https://modrinth.com/mod/fabric-api) **required**
+- [Mod Menu](https://modrinth.com/mod/modmenu)
+- [Cloth Config API](https://modrinth.com/mod/cloth-config) **optional**
 
 > [!IMPORTANT]
-> This mod requires [Fabric API](https://modrinth.com/mod/fabric-api) like most other Fabric mods.
+> If you install Mod Menu you **must** also install Cloth Config API.
+> Otherwise the game will crash if you try to configure Auto-Run.
 
-> [!NOTE]
-> This mod is client-side only, meaning it should only be installed on the client and not on servers.
+### Cross-version support
+
+When a new Minecraft update drops, most of the times this mod “just works”.
+For example `autorun-mc1.21.2-v1.1.0.jar` also works in 1.21.3 and 1.21.4.
+
+Consider the `mc1.21.2` in the tag as the minimum Minecraft version this mod runs on. Check the [Compatiblity on Modrinth](https://modrinth.com/mod/autorun/versions) or [Game Versions on CurseForge](https://www.curseforge.com/minecraft/mc-mods/autorun-fabric/files) to see which Auto-Run version is compatible with what Minecraft versions.
+
+If you cannot find a compatible version it's worth trying out the latest version of Auto-Run. In the best case it just works. In the worst case Minecraft crashes when you try to launch it.
+
+In that case please create a [GitHub Issue](https://github.com/minijun09/minecraft-automove/issues/new) and I will either update the version compatibility chart or release a new version if needed.
 
 ## Usage
 
-Press 'O' to toggle automatic walking. You can also hit the sprint key to sprint while auto-walking.
+Press <kbd>V</kbd> to toggle Auto-Run.
+If you hold a specific direction during activation, it will in that direction.
+You can also hit the sprint key to sprint while auto-walking.
 
 This keybind can be customized in the controls options.
 
+> [!NOTE]
+> The default key is <kbd>V</kbd> on every branch.
+> Existing keybindings can be changed in the controls options.
+
+## Disclaimer
+
+Almost all localization is AI-generated. If you see any translation errors or
+inaccuracies please report them in the related issue on GitHub: <https://github.com/minijun09/minecraft-automove/issues/>
+
+This is the **ONLY** part of the mod that was created with AI assistance. Everything
+else was either written by hand or in the case of third-party contributions (PRs)
+manually reviewed.
+
 ## FAQ
 
-### Can I use it in my modpack?
-Yes.
+### Do I need to install Auto-Run on the server?
 
-### Where can I download the mod?
-The only official distributions are [GitHub](https://github.com/Emonadeo/AutoRun/releases), [CurseForge](https://www.curseforge.com/minecraft/mc-mods/autorun-fabric) and [Modrinth](https://modrinth.com/mod/autorun). Please let me know if you find any other website distributing this mod.
+**No.** In fact you should **not** install it on the server.
+This is a **client-side only** mod and should only be installed on the client.
