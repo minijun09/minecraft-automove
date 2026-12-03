@@ -1,0 +1,14 @@
+{
+  "commands.automove.disable": "正在禁用自动运行",
+  "commands.automove.enable": "正在启用自动运行",
+  "config.automove.alwaysSprint": "持续冲刺",
+  "config.automove.alwaysSprint.description": "自动跑步激活时始终冲刺",
+  "config.automove.autoJump.description": "自动跑步激活时启用自动跳跃",
+  "config.automove.general": "常规设置",
+  "config.automove.persistAutoMove": "保持自动跑步",
+  "config.automove.persistAutoMove.description": "在切换维度、服务器和重生后保持自动跑步状态",
+  "config.automove.showMessage": "显示消息",
+  "config.automove.showMessage.description": "自动跑步切换时显示消息",
+  "key.automove.toggle": "切换自动跑步",
+  "title.automove.config": "AutoMove"
+}

@@ -1,0 +1,14 @@
+{
+  "commands.automove.disable": "Menonaktifkan Lari otomatis",
+  "commands.automove.enable": "Mengaktifkan Lari otomatis",
+  "config.automove.alwaysSprint": "Selalu berlari cepat",
+  "config.automove.alwaysSprint.description": "Selalu berlari cepat saat Berjalan Otomatis aktif",
+  "config.automove.autoJump.description": "Aktifkan Lompat Otomatis saat Berjalan Otomatis aktif",
+  "config.automove.general": "Umum",
+  "config.automove.persistAutoMove": "Pertahankan Berjalan Otomatis",
+  "config.automove.persistAutoMove.description": "Pertahankan status Berjalan Otomatis saat mengganti dimensi, server, dan respawn",
+  "config.automove.showMessage": "Tampilkan pesan",
+  "config.automove.showMessage.description": "Tampilkan pesan saat mengalihkan Berjalan Otomatis",
+  "key.automove.toggle": "Alihkan Berjalan Otomatis",
+  "title.automove.config": "AutoMove"
+}
