@@ -5,6 +5,7 @@ import me.shedaniel.clothconfig2.api.ConfigBuilder;
 import me.shedaniel.clothconfig2.api.ConfigCategory;
 import me.shedaniel.clothconfig2.api.ConfigEntryBuilder;
 import net.minecraft.client.gui.screen.Screen;
+import net.minecraft.client.resource.language.I18n;
 
 import java.util.function.Function;
 
@@ -26,11 +27,33 @@ public class AutoRunModMenu implements ModMenuApi {
 
         ConfigEntryBuilder entryBuilder = builder.entryBuilder();
         ConfigCategory general = builder.getOrCreateCategory("config." + AutoRun.MODID + ".general");
-        general.addEntry(entryBuilder.startIntField("config." + AutoRun.MODID + ".delayBuffer", AutoRun.getDelayBuffer())
-            .setDefaultValue(20)
-            .setTooltip("Activation buffer before Auto-Run can be cancelled again by WASD movement")
-            .setSaveConsumer(AutoRun::setDelayBuffer)
-            .build());
+        general.addEntry(entryBuilder
+                .startBooleanToggle("config.autorun.alwaysSprint", AutoRun.configSprint)
+                .setDefaultValue(false)
+                .setTooltip(I18n.translate("config.autorun.alwaysSprint.description"))
+                .setSaveConsumer(value -> AutoRun.configSprint = value)
+                .build());
+
+        general.addEntry(entryBuilder
+                .startBooleanToggle("config.autorun.persistAutoRun", AutoRun.configPersistAutoRun)
+                .setDefaultValue(false)
+                .setTooltip(I18n.translate("config.autorun.persistAutoRun.description"))
+                .setSaveConsumer(value -> AutoRun.configPersistAutoRun = value)
+                .build());
+
+        general.addEntry(entryBuilder
+                .startBooleanToggle("config.autorun.showMessage", AutoRun.configShowMessage)
+                .setDefaultValue(true)
+                .setTooltip(I18n.translate("config.autorun.showMessage.description"))
+                .setSaveConsumer(value -> AutoRun.configShowMessage = value)
+                .build());
+
+        general.addEntry(entryBuilder
+                .startBooleanToggle("options.autoJump", AutoRun.configAutoJump)
+                .setDefaultValue(true)
+                .setTooltip(I18n.translate("config.autorun.autoJump.description"))
+                .setSaveConsumer(value -> AutoRun.configAutoJump = value)
+                .build());
 
         return builder.setSavingRunnable(() -> {
             AutoRun.saveConfig(AutoRun.CFG_FILE);
