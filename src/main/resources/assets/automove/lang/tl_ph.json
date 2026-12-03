@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Karaniwang",
+  "config.automove.alwaysSprint": "Palaging tumakbo nang mabilis",
+  "config.automove.alwaysSprint.description": "Palaging tumakbo nang mabilis kapag ang Awtomatikong Takbo ay aktibo",
+  "config.automove.persistAutoMove": "Panatilihin ang Awtomatikong Takbo",
+  "config.automove.persistAutoMove.description": "Panatilihin ang status ng Awtomatikong Takbo sa pagbabago ng dimensyon, server, at muling pagsilang",
+  "config.automove.showMessage": "Ipakita ang mensahe",
+  "config.automove.showMessage.description": "Ipakita ang mensahe kapag binago ang Awtomatikong Takbo",
+  "config.automove.toggleAutoJump": "I-toggle ang Awtomatikong Pagtalon",
+  "config.automove.toggleAutoJump.description": "Paganahin ang Awtomatikong Pagtalon kapag ang Awtomatikong Takbo ay aktibo",
+  "key.automove.toggle": "I-toggle ang Awtomatikong Takbo",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Paganahin ang Awtomatikong Pagtalon kapag ang Awtomatikong Takbo ay aktibo",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

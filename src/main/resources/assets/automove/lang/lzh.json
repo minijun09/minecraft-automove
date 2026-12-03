@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "常例",
+  "config.automove.alwaysSprint": "常ニ奔駛スル",
+  "config.automove.alwaysSprint.description": "自動跑步啟動時常ニ奔駛スル",
+  "config.automove.persistAutoMove": "自動跑步ヲ保持スル",
+  "config.automove.persistAutoMove.description": "維度ヲ切替フル時ニ、サーバー及ビ蘇生後ニモ自動跑步ノ狀態ヲ保持スル",
+  "config.automove.showMessage": "メッセージヲ表示スル",
+  "config.automove.showMessage.description": "自動跑步ヲ切替フル時ニメッセージヲ表示スル",
+  "config.automove.toggleAutoJump": "自動跳躍ヲ切替フル",
+  "config.automove.toggleAutoJump.description": "自動跑步啟動時ニ自動跳躍ヲ有效ニスル",
+  "key.automove.toggle": "自動跑步ヲ切替フル",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "自動跑步啟動時ニ自動跳躍ヲ有效ニスル",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

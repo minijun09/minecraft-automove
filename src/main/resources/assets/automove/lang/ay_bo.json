@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Sapxatawi",
+  "config.automove.alwaysSprint": "Askimpi T'aqiña",
+  "config.automove.alwaysSprint.description": "Askimpi t'aqiña sapa Auto-T'aqiña tukuña",
+  "config.automove.persistAutoMove": "Liwanaña Auto-T'aqiña",
+  "config.automove.persistAutoMove.description": "Liwanaña Auto-T'aqiña sapxataki, servirinti, qhipñataki",
+  "config.automove.showMessage": "Utaña Arusiña",
+  "config.automove.showMessage.description": "Utaña arusiña ukhamatixa Auto-T'aqiña ch'amataña",
+  "config.automove.toggleAutoJump": "Ch'amataña Auto-P'iti",
+  "config.automove.toggleAutoJump.description": "Liwanaña Auto-P'iti sapa Auto-T'aqiña tukuña",
+  "key.automove.toggle": "Ch'amataña Auto-T'aqiña",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Liwanaña Auto-P'iti sapa Auto-T'aqiña tukuña",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

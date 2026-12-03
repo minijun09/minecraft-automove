@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "பொதுவான",
+  "config.automove.alwaysSprint": "எப்போதும் விரைவாக ஓடுதல்",
+  "config.automove.alwaysSprint.description": "தன்னியக் கோட்ட ஓட்டம் சக்திமான போது எப்போதும் விரைவாக ஓடுதல்",
+  "config.automove.persistAutoMove": "தன்னியக் கோட்ட ஓட்டத்தை வைத்திருக்க",
+  "config.automove.persistAutoMove.description": "பரிமாணம், சேவையகம் மற்றும் மீண்டும் பிறப்பு ஆகியவற்றை மாற்றுங்கள் போது தன்னியக் கோட்ட ஓட்ட நிலையை வைத்திருக்க",
+  "config.automove.showMessage": "செய்தி காட்ட",
+  "config.automove.showMessage.description": "தன்னியக் கோட்ட ஓட்டம் மாற்றப்பட்ட போது செய்தி காட்ட",
+  "config.automove.toggleAutoJump": "தன்னியக் சாய்வுப் பெயர்ச்சியை மாற்ற",
+  "config.automove.toggleAutoJump.description": "தன்னியக் கோட்ட ஓட்டம் சக்திமான போது தன்னியக் சாய்வுப் பெயர்ச்சியை செயல்படுத்த",
+  "key.automove.toggle": "தன்னியக் கோட்ட ஓட்டம் மாற்ற",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "தன்னியக் கோட்ட ஓட்டம் சக்திமான போது தன்னியக் சாய்வுப் பெயர்ச்சியை செயல்படுத்த",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

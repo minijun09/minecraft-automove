@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "सामान्य",
+  "config.automove.alwaysSprint": "सधैं दौडनु",
+  "config.automove.alwaysSprint.description": "अटो-रन सक्रिय भएको बेला सधैं दौडनु",
+  "config.automove.persistAutoMove": "अटो-रन जारी राखनु",
+  "config.automove.persistAutoMove.description": "आयामहरु, सर्भरहरु र पुनरुत्पत्तिमा अटो-रन सक्रिय राखनु",
+  "config.automove.showMessage": "सन्देश देखाउनु",
+  "config.automove.showMessage.description": "अटो-रन टगल गर्दा सन्देश देखाउनु",
+  "config.automove.toggleAutoJump": "अटो-जम्प टगल गर्नु",
+  "config.automove.toggleAutoJump.description": "अटो-रन सक्रिय भएको बेला अटो-जम्प सक्षम गर्नु",
+  "key.automove.toggle": "अटो-रन टगल गर्नु",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "अटो-रन सक्रिय भएको बेला अटो-जम्प सक्षम गर्नु",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

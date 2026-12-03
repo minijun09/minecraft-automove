@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Všeobecne",
+  "config.automove.alwaysSprint": "Vždy sprint",
+  "config.automove.alwaysSprint.description": "Vždy sprintovať, keď je auto-beh aktívny",
+  "config.automove.persistAutoMove": "Zachovať auto-beh",
+  "config.automove.persistAutoMove.description": "Zachovajte auto-beh pri zmene dimenzií, serverov a znovuzrodenia",
+  "config.automove.showMessage": "Zobraziť správu",
+  "config.automove.showMessage.description": "Zobraziť správu, keď je auto-beh prepnutý",
+  "config.automove.toggleAutoJump": "Prepnúť auto-skok",
+  "config.automove.toggleAutoJump.description": "Povoliť auto-skok, keď je auto-beh aktívny",
+  "key.automove.toggle": "Prepnúť auto-beh",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Povoliť auto-skok, keď je auto-beh aktívny",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

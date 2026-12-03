@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Ümumi",
+  "config.automove.alwaysSprint": "Həmişə qaçış",
+  "config.automove.alwaysSprint.description": "Avtomatik qaçış aktiv olduğunda həmişə qaçış",
+  "config.automove.persistAutoMove": "Avtomatik Qaçışı Saxla",
+  "config.automove.persistAutoMove.description": "Avtomatik qaçışı ölçülər, serverlər və yenidən doğulma zamanı saxlayın",
+  "config.automove.showMessage": "Mesajı göstər",
+  "config.automove.showMessage.description": "Avtomatik qaçış toggle olunduğu zaman mesaj göstər",
+  "config.automove.toggleAutoJump": "Avtomatik Sıçrayışı Toggle Et",
+  "config.automove.toggleAutoJump.description": "Avtomatik qaçış aktiv olduğunda Avtomatik Sıçrayışı Etkinleştir",
+  "key.automove.toggle": "Avtomatik Qaçışı Toggle Et",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Avtomatik qaçış aktiv olduğunda Avtomatik Sıçrayışı Etkinleştir",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

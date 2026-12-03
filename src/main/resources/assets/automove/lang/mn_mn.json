@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Ерөнхий",
+  "config.automove.alwaysSprint": "Үргэлж гүйлгүүр",
+  "config.automove.alwaysSprint.description": "Автоматаар гүйлгүүр идэвхтэй үед үргэлж гүйлгүүр",
+  "config.automove.persistAutoMove": "Автоматаар гүйлгүүрийг хадгалах",
+  "config.automove.persistAutoMove.description": "Хэмжээс солих, сервер сольих болон дахин сэргээх үед автоматаар гүйлгүүрийн төлөвийг хадгалах",
+  "config.automove.showMessage": "Мессеж харуулах",
+  "config.automove.showMessage.description": "Автоматаар гүйлгүүрийг солих үед мессеж харуулах",
+  "config.automove.toggleAutoJump": "Автоматаар үсрэх сольих",
+  "config.automove.toggleAutoJump.description": "Автоматаар гүйлгүүр идэвхтэй үед автоматаар үсрэхийг идэвхжүүлэх",
+  "key.automove.toggle": "Автоматаар гүйлгүүр сольих",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Автоматаар гүйлгүүр идэвхтэй үед автоматаар үсрэхийг идэвхжүүлэх",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

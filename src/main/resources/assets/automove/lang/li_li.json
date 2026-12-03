@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Algemein",
+  "config.automove.alwaysSprint": "Altijd sprinten",
+  "config.automove.alwaysSprint.description": "Altijd sprinten wanneer AutoMove actief is",
+  "config.automove.persistAutoMove": "AutoMove behauwen",
+  "config.automove.persistAutoMove.description": "Behauw AutoMove aover dimensies, servers en respawns",
+  "config.automove.showMessage": "Berich weargaeve",
+  "config.automove.showMessage.description": "Toon 'n berich wanneer AutoMove wisselt",
+  "config.automove.toggleAutoJump": "Auto-Jump wisselje",
+  "config.automove.toggleAutoJump.description": "Aktiveer Auto-Jump zoleang AutoMove actief is",
+  "key.automove.toggle": "AutoMove wisselje",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Aktiveer Auto-Jump zoleang AutoMove actief is",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

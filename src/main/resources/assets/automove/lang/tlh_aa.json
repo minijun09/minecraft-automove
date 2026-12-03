@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "QaPlah",
+  "config.automove.alwaysSprint": "SuvwI' nIbHa'",
+  "config.automove.alwaysSprint.description": "SuvwI' yIqapla' 'ej yImaq 'ach QaPlah jInIbHa' 'oS",
+  "config.automove.persistAutoMove": "AutoMove taQ",
+  "config.automove.persistAutoMove.description": "AutoMove 'e' Daq Qapla' Daq'a', je teq, je nIteb",
+  "config.automove.showMessage": "Qapla' jatIvjaj",
+  "config.automove.showMessage.description": "jatIvjaj 'e' Daq AutoMove satIq 'ej QaPlah",
+  "config.automove.toggleAutoJump": "Auto-Jump taQ",
+  "config.automove.toggleAutoJump.description": "Auto-Jump 'e' Daq chap 'ach AutoMove taq",
+  "key.automove.toggle": "AutoMove taQ",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Auto-Jump 'e' Daq chap 'ach AutoMove taq",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

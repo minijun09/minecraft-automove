@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Ընդհանուր",
+  "config.automove.alwaysSprint": "Միշտ վազել",
+  "config.automove.alwaysSprint.description": "Միշտ վազիր, երբ Ավտո-Վազումը ակտիվ է",
+  "config.automove.persistAutoMove": "Պահպանել Ավտո-Վազումը",
+  "config.automove.persistAutoMove.description": "Պահպանիր Ավտո-Վազումը չափսերի, սերվերների և վերածնունդի միջև",
+  "config.automove.showMessage": "Ցույց տալ հաղորդագրությունը",
+  "config.automove.showMessage.description": "Ցույց տալ հաղորդագրությունը, երբ Ավտո-Վազումը միացված է",
+  "config.automove.toggleAutoJump": "Փոխել Ավտո-Թռիչքը",
+  "config.automove.toggleAutoJump.description": "Միացրեք Ավտո-Թռիչքը, երբ Ավտո-Վազումը ակտիվ է",
+  "key.automove.toggle": "Փոխել Ավտո-Վազումը",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Միացրեք Ավտո-Թռիչքը, երբ Ավտո-Վազումը ակտիվ է",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

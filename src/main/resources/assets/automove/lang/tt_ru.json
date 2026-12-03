@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Башлыча",
+  "config.automove.alwaysSprint": "Һәр вакыт йөгерү",
+  "config.automove.alwaysSprint.description": "Авто-йөгерү актив булганда һәр вакыт йөгерү",
+  "config.automove.persistAutoMove": "Авто-йөгерүне сакла",
+  "config.automove.persistAutoMove.description": "Авто-йөгерүне үлчәмнәр, серверлар һәм яңадан туу вакытында сакла",
+  "config.automove.showMessage": "Хәбәрне күрсәт",
+  "config.automove.showMessage.description": "Авто-йөгерү үзгәртелгәндә хәбәрне күрсәт",
+  "config.automove.toggleAutoJump": "Авто-секерүне үзгәрт",
+  "config.automove.toggleAutoJump.description": "Авто-йөгерү актив булганда авто-секерүне үзгәрт",
+  "key.automove.toggle": "Авто-йөгерүне үзгәрт",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Авто-йөгерү актив булганда авто-секерүне үзгәрт",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

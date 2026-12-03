@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Oppá",
+  "config.automove.alwaysSprint": "Juoigi",
+  "config.automove.alwaysSprint.description": "Juoigi ájga go Auto-juoigi lea aktihva",
+  "config.automove.persistAutoMove": "Gozihit Auto-juoigi",
+  "config.automove.persistAutoMove.description": "Gozihit Auto-juoigi maŋŋebealetid, servverraid, ja fas-farasdoaluid maŋŋel",
+  "config.automove.showMessage": "Čájet viesti",
+  "config.automove.showMessage.description": "Čájet viesti go Auto-juoigi johtolahkui",
+  "config.automove.toggleAutoJump": "Johtolahka Auto-vahca",
+  "config.automove.toggleAutoJump.description": "Aktivitere Auto-vahca go Auto-juoigi lea aktihva",
+  "key.automove.toggle": "Johtolahka Auto-juoigi",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Aktivitere Auto-vahca go Auto-juoigi lea aktihva",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

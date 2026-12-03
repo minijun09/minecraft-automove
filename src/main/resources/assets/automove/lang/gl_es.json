@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "General",
+  "config.automove.alwaysSprint": "Sempre correr",
+  "config.automove.alwaysSprint.description": "Sempre correr mentres AutoMove está activo",
+  "config.automove.persistAutoMove": "Persistir AutoMove",
+  "config.automove.persistAutoMove.description": "Manter AutoMove activado entre dimensións, servidores e reaparicions",
+  "config.automove.showMessage": "Mostrar mensaxe",
+  "config.automove.showMessage.description": "Mostrar un mensaxe cando cambia AutoMove",
+  "config.automove.toggleAutoJump": "Cambiar Auto-Jump",
+  "config.automove.toggleAutoJump.description": "Activar Auto-Jump mentres AutoMove está activo",
+  "key.automove.toggle": "Cambiar AutoMove",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Activar Auto-Jump mentres AutoMove está activo",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

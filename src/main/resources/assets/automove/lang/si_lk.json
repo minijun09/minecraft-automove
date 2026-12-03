@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "සාමාන්ය",
+  "config.automove.alwaysSprint": "සැමවිටම දිව ගිය",
+  "config.automove.alwaysSprint.description": "ස්වයංක්‍රීය-ධාවනය왕క‍්‍රීය වූ විට සැමවිටම දිව ගිය",
+  "config.automove.persistAutoMove": "ස්වයංක්‍රීය-ධාවනය කරගෙන යාම",
+  "config.automove.persistAutoMove.description": "මාඩ, සර්වරු සහ පුනරුත්පත්තිය පුරා ස්වයංක්‍රීය-ධාවනය ක්‍රීයව තබා ගැනීම",
+  "config.automove.showMessage": "පණිවුඩ පෙන්වන්න",
+  "config.automove.showMessage.description": "ස්වයංක්‍රීය-ධාවනය ටොගල් කරන විට පණිවුඩ පෙන්වන්න",
+  "config.automove.toggleAutoJump": "ස්වයංක්‍රීය-පැනීම ටොගල් කරන්න",
+  "config.automove.toggleAutoJump.description": "ස්වයංක්‍රීය-ධාවනය ක්‍රීයව ඇති විට ස්වයංක්‍රීය-පැනීම සක්‍රිය කරන්න",
+  "key.automove.toggle": "ස්වයංක්‍රීය-ධාවනය ටොගල් කරන්න",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "ස්වයංක්‍රීය-ධාවනය ක්‍රීයව ඇති විට ස්වයංක්‍රීය-පැනීම සක්‍රිය කරන්න",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

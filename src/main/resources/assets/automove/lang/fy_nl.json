@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Algemien",
+  "config.automove.alwaysSprint": "Altyd sprinte",
+  "config.automove.alwaysSprint.description": "Altyd sprinte as AutoMove aktief is",
+  "config.automove.persistAutoMove": "AutoMove behâlde",
+  "config.automove.persistAutoMove.description": "Hâld AutoMove oan oer dimensies, servers en respawns",
+  "config.automove.showMessage": "Berjocht werjaan",
+  "config.automove.showMessage.description": "Werjaan in berjocht as AutoMove switsje",
+  "config.automove.toggleAutoJump": "Auto-Jump omswitsje",
+  "config.automove.toggleAutoJump.description": "Aktivearje Auto-Jump wylst AutoMove aktief is",
+  "key.automove.toggle": "AutoMove omswitsje",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Aktivearje Auto-Jump wylst AutoMove aktief is",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

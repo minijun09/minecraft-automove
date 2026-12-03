@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Gjenerâl",
+  "config.automove.alwaysSprint": "Simpri cori",
+  "config.automove.alwaysSprint.description": "Simpri cori mentre che AutoMove al è atîf",
+  "config.automove.persistAutoMove": "Persistê AutoMove",
+  "config.automove.persistAutoMove.description": "Tignî AutoMove atîf tra dimensiôns, servidôrs e rivîts",
+  "config.automove.showMessage": "Mostre messaç",
+  "config.automove.showMessage.description": "Mostre un messaç cuant che AutoMove al ven cambiat",
+  "config.automove.toggleAutoJump": "Cambié Auto-Jump",
+  "config.automove.toggleAutoJump.description": "Atîf Auto-Jump mentre che AutoMove al è atîf",
+  "key.automove.toggle": "Cambié AutoMove",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Atîf Auto-Jump mentre che AutoMove al è atîf",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

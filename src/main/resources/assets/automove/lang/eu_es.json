@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Orokorra",
+  "config.automove.alwaysSprint": "Beti Korrika",
+  "config.automove.alwaysSprint.description": "Beti korrika egiten Auto-Korrika aktiboan dagoen bitartean",
+  "config.automove.persistAutoMove": "Mantendu Auto-Korrika",
+  "config.automove.persistAutoMove.description": "Mantendu Auto-Korrika dimentsio, zerbitzari eta bertsarketa guztietan",
+  "config.automove.showMessage": "Erakutsi Mezua",
+  "config.automove.showMessage.description": "Erakutsi mezua Auto-Korrika aktibatzen denean",
+  "config.automove.toggleAutoJump": "Txandakatu Auto-Jauzia",
+  "config.automove.toggleAutoJump.description": "Aktibatu Auto-Jauzia Auto-Korrika aktiboan dagoen bitartean",
+  "key.automove.toggle": "Txandakatu Auto-Korrika",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Aktibatu Auto-Jauzia Auto-Korrika aktiboan dagoen bitartean",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

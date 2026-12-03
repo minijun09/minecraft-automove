@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Опште",
+  "config.automove.alwaysSprint": "Увек трка",
+  "config.automove.alwaysSprint.description": "Увек трчати док је авто-трка активна",
+  "config.automove.persistAutoMove": "Задржи авто-трку",
+  "config.automove.persistAutoMove.description": "Задржи авто-трку при промени димензија, сервера и препорођаја",
+  "config.automove.showMessage": "Прикажи поруку",
+  "config.automove.showMessage.description": "Прикажи поруку када се авто-трка пребаца",
+  "config.automove.toggleAutoJump": "Пребаци авто-скок",
+  "config.automove.toggleAutoJump.description": "Омогући авто-скок док је авто-трка активна",
+  "key.automove.toggle": "Пребаци авто-трку",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Омогући авто-скок док је авто-трка активна",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

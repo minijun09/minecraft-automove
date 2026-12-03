@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Allgemaai",
+  "config.automove.alwaysSprint": "Immer sprinta",
+  "config.automove.alwaysSprint.description": "Immer sprinta, wennsd der AutoMove aktiiv is",
+  "config.automove.persistAutoMove": "AutoMove bihaua",
+  "config.automove.persistAutoMove.description": "Hoidst der AutoMove ibera Dimensionan, Serva und Respawns",
+  "config.automove.showMessage": "Nachricht zoagn",
+  "config.automove.showMessage.description": "Zoag a Nachricht, wennsd der AutoMove umogschouta wiad",
+  "config.automove.toggleAutoJump": "Auto-Jump umogschoutn",
+  "config.automove.toggleAutoJump.description": "Aktivier Auto-Jump, wennsd der AutoMove aktiv is",
+  "key.automove.toggle": "AutoMove umogschoutn",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Aktivier Auto-Jump, wennsd der AutoMove aktiv is",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

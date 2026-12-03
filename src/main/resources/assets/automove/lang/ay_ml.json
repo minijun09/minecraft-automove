@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Tyi'tia K'awi",
+  "config.automove.alwaysSprint": "Sto Sa'i K'awe",
+  "config.automove.alwaysSprint.description": "Sto sa'i k'awe ki'an yaw Auto-K'awe yo'o",
+  "config.automove.persistAutoMove": "Jwe'e Auto-K'awe",
+  "config.automove.persistAutoMove.description": "Jwe'e Auto-K'awe ki'an sto'o, k'awa'a yo'a, sto swe'e",
+  "config.automove.showMessage": "Ti'i Tso'o",
+  "config.automove.showMessage.description": "Ti'i tso'o ki'an Auto-K'awe pja'i",
+  "config.automove.toggleAutoJump": "Pja'i Auto-Si'",
+  "config.automove.toggleAutoJump.description": "Yo'o Auto-Si' ki'an Auto-K'awe yo'o",
+  "key.automove.toggle": "Pja'i Auto-K'awe",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Yo'o Auto-Si' ki'an Auto-K'awe yo'o",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

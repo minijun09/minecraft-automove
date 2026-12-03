@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "عام",
+  "config.automove.alwaysSprint": "دائماً يركض",
+  "config.automove.alwaysSprint.description": "اركض دائماً عندما يكون AutoMove نشطاً",
+  "config.automove.persistAutoMove": "احتفظ بـ AutoMove",
+  "config.automove.persistAutoMove.description": "احتفظ بـ AutoMove قيد التشغيل عبر الأبعاد والخوادم والإحياء",
+  "config.automove.showMessage": "اعرض الرسالة",
+  "config.automove.showMessage.description": "اعرض رسالة عند تبديل AutoMove",
+  "config.automove.toggleAutoJump": "بديل Auto-Jump",
+  "config.automove.toggleAutoJump.description": "قم بتفعيل Auto-Jump عندما يكون AutoMove نشطاً",
+  "key.automove.toggle": "بديل AutoMove",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "قم بتفعيل Auto-Jump عندما يكون AutoMove نشطاً",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

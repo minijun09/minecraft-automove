@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Основне",
+  "config.automove.alwaysSprint": "Завжды спрынт",
+  "config.automove.alwaysSprint.description": "Завжды спрынціты при актывным авто-бігу",
+  "config.automove.persistAutoMove": "Збережыты авто-біг",
+  "config.automove.persistAutoMove.description": "Збережыты авто-біг при змині вымірянь, сервірів та воскрішенні",
+  "config.automove.showMessage": "Показыты звістку",
+  "config.automove.showMessage.description": "Показыты звістку при переключеню авто-бігу",
+  "config.automove.toggleAutoJump": "Переключыты авто-скок",
+  "config.automove.toggleAutoJump.description": "Вімкныты авто-скок при актывным авто-бігу",
+  "key.automove.toggle": "Переключыты авто-біг",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Вімкныты авто-скок при актывным авто-бігу",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

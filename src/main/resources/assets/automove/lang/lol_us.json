@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Generalz LOL",
+  "config.automove.alwaysSprint": "I haz always sprint",
+  "config.automove.alwaysSprint.description": "Much run, such fast, very auto, wow. Sprintz forever when AutoMove on",
+  "config.automove.persistAutoMove": "Pls no lose my runing",
+  "config.automove.persistAutoMove.description": "Kep da AutoMove across da dimensionz n servurz n resurrections, plz?",
+  "config.automove.showMessage": "Speek 2 me pls",
+  "config.automove.showMessage.description": "Show messagez wen AutoMove toggles lol. Such communication, much informz",
+  "config.automove.toggleAutoJump": "Flip da auto jumpz",
+  "config.automove.toggleAutoJump.description": "Much jump, enable auto-jump wen AutoMove is goings on",
+  "key.automove.toggle": "Togglez da auto-runings",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Much jump, enable auto-jump wen AutoMove is goings on",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

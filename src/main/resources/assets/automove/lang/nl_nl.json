@@ -1,0 +1,14 @@
+{
+  "commands.automove.disable": "Automatisch rennen wordt gedeactiveerd",
+  "commands.automove.enable": "Automatisch rennen wordt geactiveerd",
+  "config.automove.alwaysSprint": "Altijd sprinten",
+  "config.automove.alwaysSprint.description": "Altijd sprinten terwijl Automatisch rennen actief is",
+  "config.automove.autoJump.description": "Schakel Automatisch springen in terwijl Automatisch rennen actief is",
+  "config.automove.general": "Algemeen",
+  "config.automove.persistAutoMove": "Automatisch rennen behouden",
+  "config.automove.persistAutoMove.description": "Houd Automatisch rennen ingeschakeld over dimensies, servers en herspawns",
+  "config.automove.showMessage": "Bericht weergeven",
+  "config.automove.showMessage.description": "Toon een bericht wanneer Automatisch rennen wordt gewijzigd",
+  "key.automove.toggle": "Automatisch rennen omschakelen",
+  "title.automove.config": "AutoMove"
+}

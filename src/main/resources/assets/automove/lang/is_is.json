@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Almennt",
+  "config.automove.alwaysSprint": "Alltaf hlaup",
+  "config.automove.alwaysSprint.description": "Alltaf hlaup meðan AutoMove er virkt",
+  "config.automove.persistAutoMove": "Varðveita AutoMove",
+  "config.automove.persistAutoMove.description": "Varðveita AutoMove virkt yfir víddir, þjóna og endurspilun",
+  "config.automove.showMessage": "Sýna skilaboð",
+  "config.automove.showMessage.description": "Sýna skilaboð þegar AutoMove er skipt",
+  "config.automove.toggleAutoJump": "Víxla Auto-Jump",
+  "config.automove.toggleAutoJump.description": "Virkja Auto-Jump meðan AutoMove er virkt",
+  "key.automove.toggle": "Víxla AutoMove",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Virkja Auto-Jump meðan AutoMove er virkt",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

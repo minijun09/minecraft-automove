@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "പൊതുവായ",
+  "config.automove.alwaysSprint": "എപ്പോഴും ഓടുക",
+  "config.automove.alwaysSprint.description": "ഓട്ടോ-റൺ സജീവമായിരിക്കുമ്പോൾ എപ്പോഴും ഓടുക",
+  "config.automove.persistAutoMove": "ഓട്ടോ-റൺ തുടരുക",
+  "config.automove.persistAutoMove.description": "മാനങ്ങൾ, സെർവറുകൾ, പുനരുജ്ജീവനത്തിലെ ഓട്ടോ-റൺ സജീവമായി സൂക്ഷിക്കുക",
+  "config.automove.showMessage": "സന്ദേശം കാണിക്കുക",
+  "config.automove.showMessage.description": "ഓട്ടോ-റൺ ടോഗിൾ ചെയ്യുമ്പോൾ സന്ദേശം കാണിക്കുക",
+  "config.automove.toggleAutoJump": "ഓട്ടോ-ജമ്പ് ടോഗിൾ ചെയ്യുക",
+  "config.automove.toggleAutoJump.description": "ഓട്ടോ-റൺ സജീവമായിരിക്കുമ്പോൾ ഓട്ടോ-ജമ്പ് സജീവമാക്കുക",
+  "key.automove.toggle": "ഓട്ടോ-റൺ ടോഗിൾ ചെയ്യുക",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "ഓട്ടോ-റൺ സജീവമായിരിക്കുമ്പോൾ ഓട്ടോ-ജമ്പ് സജീവമാക്കുക",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

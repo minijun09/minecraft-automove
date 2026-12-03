@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Guud",
+  "config.automove.alwaysSprint": "Iska iska jeed",
+  "config.automove.alwaysSprint.description": "Iska iska jeed markii Auto-Jeed la bilaabay",
+  "config.automove.persistAutoMove": "Hayso Auto-Jeed",
+  "config.automove.persistAutoMove.description": "Hayso Auto-Jeed inta lagu jiro calmadooyin, khadimadooyinka, iyo dib-dhacooyin",
+  "config.automove.showMessage": "Tusaa Fariinta",
+  "config.automove.showMessage.description": "Tusaa fariinta markii Auto-Jeed la safo",
+  "config.automove.toggleAutoJump": "Bedeledeloa Auto-Bodnid",
+  "config.automove.toggleAutoJump.description": "Sii wad Auto-Bodnid markii Auto-Jeed la bilaabay",
+  "key.automove.toggle": "Bedeledeloa Auto-Jeed",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Sii wad Auto-Bodnid markii Auto-Jeed la bilaabay",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

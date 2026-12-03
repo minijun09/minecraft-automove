@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Generale",
+  "config.automove.alwaysSprint": "Sempre Kuri",
+  "config.automove.alwaysSprint.description": "Sempre kuri dum Auto-Kuri estas aktiva",
+  "config.automove.persistAutoMove": "Persister Auto-Kuri",
+  "config.automove.persistAutoMove.description": "Mantener Auto-Kuri tra dimensiones, servile, e reviviĝi",
+  "config.automove.showMessage": "Monstar Mesaje",
+  "config.automove.showMessage.description": "Monstar mesaje dum Auto-Kuri toggles",
+  "config.automove.toggleAutoJump": "Togglere Auto-Salte",
+  "config.automove.toggleAutoJump.description": "Enablere Auto-Salte dum Auto-Kuri aktiva",
+  "key.automove.toggle": "Togglere Auto-Kuri",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Enablere Auto-Salte dum Auto-Kuri aktiva",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

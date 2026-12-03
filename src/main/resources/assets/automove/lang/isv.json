@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Opšte",
+  "config.automove.alwaysSprint": "Vsegda trčanje",
+  "config.automove.alwaysSprint.description": "Vsegda trčati, koga je avto-trčanije aktivno",
+  "config.automove.persistAutoMove": "Sochraniti avto-trčanije",
+  "config.automove.persistAutoMove.description": "Sochraniti avto-trčanije pri izmjenjanju dimenzij, serverov i voskrešenja",
+  "config.automove.showMessage": "Pokazati poruku",
+  "config.automove.showMessage.description": "Pokazati poruku, koga se avto-trčanije preključuje",
+  "config.automove.toggleAutoJump": "Preključiti avto-skok",
+  "config.automove.toggleAutoJump.description": "Omogućiti avto-skok, koga je avto-trčanije aktivno",
+  "key.automove.toggle": "Preključiti avto-trčanije",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Omogućiti avto-skok, koga je avto-trčanije aktivno",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

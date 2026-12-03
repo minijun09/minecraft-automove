@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Algemeen",
+  "config.automove.alwaysSprint": "Aaltied sprinten",
+  "config.automove.alwaysSprint.description": "Sprinten aaltied terwiel Auto-Sprinten aktief is",
+  "config.automove.persistAutoMove": "Behound Auto-Sprinten",
+  "config.automove.persistAutoMove.description": "Behound Auto-Sprinten over dimensies, servers en wederopstanding",
+  "config.automove.showMessage": "Berichje tonen",
+  "config.automove.showMessage.description": "Berichje tonen wanneer Auto-Sprinten wordt in-/uitgeschakeld",
+  "config.automove.toggleAutoJump": "Auto-Spong aan/uitzetten",
+  "config.automove.toggleAutoJump.description": "Zet Auto-Spong aan wanneer Auto-Sprinten aktief is",
+  "key.automove.toggle": "Auto-Sprinten aan/uitzetten",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Zet Auto-Spong aan wanneer Auto-Sprinten aktief is",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Purvos Kerrys",
+  "config.automove.alwaysSprint": "Kynnyow Vryntes",
+  "config.automove.alwaysSprint.description": "Kynnyow vryntes dell Auto-Kynnyow a vo agan",
+  "config.automove.persistAutoMove": "Gorhollow Auto-Kynnyow",
+  "config.automove.persistAutoMove.description": "Dhedha Auto-Kynnyow orth oll mynydnyow, servyow, ha dasworra",
+  "config.automove.showMessage": "Diskouez Peswar Dyer",
+  "config.automove.showMessage.description": "Diskouez peswar dyer pan vef Auto-Kynnyow y-chanjyow",
+  "config.automove.toggleAutoJump": "Chanja Auto-Lamm",
+  "config.automove.toggleAutoJump.description": "Gallos Auto-Lamm dell Auto-Kynnyow agan",
+  "key.automove.toggle": "Chanja Auto-Kynnyow",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Gallos Auto-Lamm dell Auto-Kynnyow agan",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Høgt Nynorsk",
+  "config.automove.alwaysSprint": "Alltid sprint",
+  "config.automove.alwaysSprint.description": "Løp alltid medan Auto-Sprint vert aktivt",
+  "config.automove.persistAutoMove": "Bevar Auto-Sprint",
+  "config.automove.persistAutoMove.description": "Bevar Auto-Sprint attmed dimensjonar, vertsservarar og gjenoppliving",
+  "config.automove.showMessage": "Syn melding",
+  "config.automove.showMessage.description": "Syn melding når Auto-Sprint vert slegen på",
+  "config.automove.toggleAutoJump": "Slå Auto-Hopp på/av",
+  "config.automove.toggleAutoJump.description": "Slå Auto-Hopp på medan Auto-Sprint vert aktivt",
+  "key.automove.toggle": "Slå Auto-Sprint på/av",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Slå Auto-Hopp på medan Auto-Sprint vert aktivt",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

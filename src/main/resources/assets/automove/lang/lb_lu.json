@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Allgemeng",
+  "config.automove.alwaysSprint": "Ëmmer sprinten",
+  "config.automove.alwaysSprint.description": "Ëmmer sprinten, solange AutoMove aktiv ass",
+  "config.automove.persistAutoMove": "AutoMove behalen",
+  "config.automove.persistAutoMove.description": "Behal AutoMove iwwer Dimensiounen, Serveren an Respawns",
+  "config.automove.showMessage": "Messag weisen",
+  "config.automove.showMessage.description": "Weies eng Messag, wann AutoMove gewiesselt gëtt",
+  "config.automove.toggleAutoJump": "Auto-Jump wiesselen",
+  "config.automove.toggleAutoJump.description": "Aktivéier Auto-Jump, solange AutoMove aktiv ass",
+  "key.automove.toggle": "AutoMove wiesselen",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Aktivéier Auto-Jump, solange AutoMove aktiv ass",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

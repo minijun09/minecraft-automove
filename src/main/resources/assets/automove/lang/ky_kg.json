@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Жалпы",
+  "config.automove.alwaysSprint": "Дайыма чуркап",
+  "config.automove.alwaysSprint.description": "Автоматты чуркоо активдүү болгондо дайыма чуркап",
+  "config.automove.persistAutoMove": "Автоматты чуркоону сактоо",
+  "config.automove.persistAutoMove.description": "Өлчөм, сервер жана кайра туулап жатуу учурунда автоматты чуркоо абалын сактоо",
+  "config.automove.showMessage": "Билдирүүнү көрсөтүү",
+  "config.automove.showMessage.description": "Автоматты чуркоону которгондо билдирүүнү көрсөтүү",
+  "config.automove.toggleAutoJump": "Автоматты секирүүнү которгөлөө",
+  "config.automove.toggleAutoJump.description": "Автоматты чуркоо активдүү болгондо автоматты секирүүнү иштеттүү",
+  "key.automove.toggle": "Автоматты чуркоону которгөлөө",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Автоматты чуркоо активдүү болгондо автоматты секирүүнү иштеттүү",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

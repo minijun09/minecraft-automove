@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "عام",
+  "config.automove.alwaysSprint": "ہمیشہ دوڑیں",
+  "config.automove.alwaysSprint.description": "جب آٹو-رن فعال ہو تو ہمیشہ دوڑیں",
+  "config.automove.persistAutoMove": "آٹو-رن جاری رکھیں",
+  "config.automove.persistAutoMove.description": "اعدادوشمار، سرورز اور دوبارہ سانس کے دوران آٹو-رن کو فعال رکھیں",
+  "config.automove.showMessage": "پیغام دکھائیں",
+  "config.automove.showMessage.description": "آٹو-رن کو ٹوگل کرتے وقت پیغام دکھائیں",
+  "config.automove.toggleAutoJump": "آٹو-جمپ ٹوگل کریں",
+  "config.automove.toggleAutoJump.description": "جب آٹو-رن فعال ہو تو آٹو-جمپ فعال کریں",
+  "key.automove.toggle": "آٹو-رن ٹوگل کریں",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "جب آٹو-رن فعال ہو تو آٹو-جمپ فعال کریں",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

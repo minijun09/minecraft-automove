@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Cyffredinol",
+  "config.automove.alwaysSprint": "Rhedeg Yn Wastod",
+  "config.automove.alwaysSprint.description": "Rhedeg yn wastod tra mae Auto-Rhedeg yn weithredol",
+  "config.automove.persistAutoMove": "Parhau Auto-Rhedeg",
+  "config.automove.persistAutoMove.description": "Cadw Auto-Rhedeg ar draws dimensiynau, gweinyddion, ac adsefydlu",
+  "config.automove.showMessage": "Dangos Neges",
+  "config.automove.showMessage.description": "Dangos neges pan mae Auto-Rhedeg yn toglo",
+  "config.automove.toggleAutoJump": "Toglo Auto-Neidio",
+  "config.automove.toggleAutoJump.description": "Galluogi Auto-Neidio tra mae Auto-Rhedeg yn weithredol",
+  "key.automove.toggle": "Toglo Auto-Rhedeg",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Galluogi Auto-Neidio tra mae Auto-Rhedeg yn weithredol",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

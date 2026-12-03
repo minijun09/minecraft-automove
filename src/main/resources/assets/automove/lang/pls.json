@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Ló K'ohow",
+  "config.automove.alwaysSprint": "Tíl k'ohow Wich'",
+  "config.automove.alwaysSprint.description": "Tíl k'ohow wich' sa'a Auto-K'ohow k'alaj",
+  "config.automove.persistAutoMove": "Tél Auto-K'ohow",
+  "config.automove.persistAutoMove.description": "Tél Auto-K'ohow sa'a heb ché'el, k'alaj na'ab, sto naw",
+  "config.automove.showMessage": "Xikin Tso'",
+  "config.automove.showMessage.description": "Xikin tso' sa'a Auto-K'ohow p'ix",
+  "config.automove.toggleAutoJump": "P'ix Auto-Och'",
+  "config.automove.toggleAutoJump.description": "K'alaj Auto-Och' sa'a Auto-K'ohow k'alaj",
+  "key.automove.toggle": "P'ix Auto-K'ohow",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "K'alaj Auto-Och' sa'a Auto-K'ohow k'alaj",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

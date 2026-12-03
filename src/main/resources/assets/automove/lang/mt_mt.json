@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Ġenerali",
+  "config.automove.alwaysSprint": "Ħafna Ħarsa",
+  "config.automove.alwaysSprint.description": "Ħarsa ħafna meta l-AutoMove huwa attiv",
+  "config.automove.persistAutoMove": "Żomm AutoMove",
+  "config.automove.persistAutoMove.description": "Żomm l-AutoMove ikkunfiguraw fuq dimensjonijiet, servers, u rborn",
+  "config.automove.showMessage": "Ura Messaġġ",
+  "config.automove.showMessage.description": "Ura messaġġ meta l-AutoMove huwa mgħaddi",
+  "config.automove.toggleAutoJump": "Ibdel Auto-Jump",
+  "config.automove.toggleAutoJump.description": "Ippermetti l-Auto-Jump meta l-AutoMove huwa attiv",
+  "key.automove.toggle": "Ibdel AutoMove",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Ippermetti l-Auto-Jump meta l-AutoMove huwa attiv",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

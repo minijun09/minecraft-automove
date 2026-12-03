@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Ĝenerala",
+  "config.automove.alwaysSprint": "Ĉiame Rapido",
+  "config.automove.alwaysSprint.description": "Ĉiame rapido dum Aŭto-Kuri estas aktiva, mia amiko",
+  "config.automove.persistAutoMove": "Persisti Aŭto-Kuron",
+  "config.automove.persistAutoMove.description": "Teni Aŭto-Kuron dum ĉiaj dimensioj, serviloj, kaj reviviĝoj",
+  "config.automove.showMessage": "Montri Mesaĝon",
+  "config.automove.showMessage.description": "Montri mesaĝon dum Aŭto-Kuri ŝanĝiĝas, bonvolu",
+  "config.automove.toggleAutoJump": "Ŝanĝi Aŭto-Salto",
+  "config.automove.toggleAutoJump.description": "Aktivigi Aŭto-Salton dum Aŭto-Kuri estas aktiva",
+  "key.automove.toggle": "Ŝanĝi Aŭto-Kuron",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Aktivigi Aŭto-Salton dum Aŭto-Kuri estas aktiva",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

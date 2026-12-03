@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Generall, in sooth",
+  "config.automove.alwaysSprint": "Alway Dost Sprint",
+  "config.automove.alwaysSprint.description": "Hath thy traveler ever-swift whilst the AutoMove art active, 'tis sure",
+  "config.automove.persistAutoMove": "Persist, the AutoMove Doth",
+  "config.automove.persistAutoMove.description": "Keep thy AutoMove most steadfast 'cross dimensions, servers, and rebirths forsooth",
+  "config.automove.showMessage": "Display a Missive",
+  "config.automove.showMessage.description": "When AutoMove doth toggle, pray show unto thee a message, we beseech thee",
+  "config.automove.toggleAutoJump": "Toggle, the Auto-Jump Doth",
+  "config.automove.toggleAutoJump.description": "Enable Auto-Jump whilst the AutoMove art in motion, by thy hand",
+  "key.automove.toggle": "Toggle the AutoMove",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Enable Auto-Jump whilst the AutoMove art in motion, by thy hand",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

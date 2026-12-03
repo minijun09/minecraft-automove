@@ -1,0 +1,14 @@
+{
+  "commands.automove.disable": "ऑटो-रन निष्क्रिय किया जा रहा है",
+  "commands.automove.enable": "ऑटो-रन सक्रिय किया जा रहा है",
+  "config.automove.alwaysSprint": "हमेशा दौड़ें",
+  "config.automove.alwaysSprint.description": "ऑटो-रन सक्रिय होने पर हमेशा दौड़ें",
+  "config.automove.autoJump.description": "ऑटो-रन सक्रिय होने पर ऑटो-जम्प सक्षम करें",
+  "config.automove.general": "सामान्य",
+  "config.automove.persistAutoMove": "ऑटो-रन को जारी रखें",
+  "config.automove.persistAutoMove.description": "आयामों, सर्वर और पुनः जन्म के बीच ऑटो-रन को सक्रिय रखें",
+  "config.automove.showMessage": "संदेश दिखाएं",
+  "config.automove.showMessage.description": "ऑटो-रन को टॉगल करने पर संदेश दिखाएं",
+  "key.automove.toggle": "ऑटो-रन को टॉगल करें",
+  "title.automove.config": "AutoMove"
+}

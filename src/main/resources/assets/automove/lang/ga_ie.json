@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Ginearálta",
+  "config.automove.alwaysSprint": "Bí ag Rith i gCónaí",
+  "config.automove.alwaysSprint.description": "Bí ag rith i gCónaí agus an tAuto-Rith gníomhach",
+  "config.automove.persistAutoMove": "Coimeád an Auto-Rith",
+  "config.automove.persistAutoMove.description": "Coimeád an Auto-Rith ar fud na dtoise, na bhfreastalaí, agus na n-athbhásanna",
+  "config.automove.showMessage": "Taispeáin Teachtaireacht",
+  "config.automove.showMessage.description": "Taispeáin teachtaireacht nuair a bhíonn an Auto-Rith á scoránú",
+  "config.automove.toggleAutoJump": "Scoránaigh an Auto-Léim",
+  "config.automove.toggleAutoJump.description": "Cumasaigh an Auto-Léim agus an tAuto-Rith gníomhach",
+  "key.automove.toggle": "Scoránaigh an Auto-Rith",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Cumasaigh an Auto-Léim agus an tAuto-Rith gníomhach",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Général",
+  "config.automove.alwaysSprint": "Toujours courir",
+  "config.automove.alwaysSprint.description": "Toujours courir pendant que l'AutoMove est actif",
+  "config.automove.persistAutoMove": "Conserver l'AutoMove",
+  "config.automove.persistAutoMove.description": "Garder l'AutoMove activé entre les dimensions, serveurs et réapparitions",
+  "config.automove.showMessage": "Afficher un message",
+  "config.automove.showMessage.description": "Afficher un message lors du basculement de l'AutoMove",
+  "config.automove.toggleAutoJump": "Basculer Auto-Jump",
+  "config.automove.toggleAutoJump.description": "Activer Auto-Jump pendant que l'AutoMove est actif",
+  "key.automove.toggle": "Basculer l'AutoMove",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Activer Auto-Jump pendant que l'AutoMove est actif",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

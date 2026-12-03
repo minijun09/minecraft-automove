@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "General",
+  "config.automove.alwaysSprint": "Alergare continuă",
+  "config.automove.alwaysSprint.description": "Alergare continuă în timp ce AutoMove este activ",
+  "config.automove.persistAutoMove": "Persistă AutoMove",
+  "config.automove.persistAutoMove.description": "Menține AutoMove activat între dimensiuni, servere și reînviiri",
+  "config.automove.showMessage": "Arată mesaj",
+  "config.automove.showMessage.description": "Arată un mesaj când AutoMove este comutat",
+  "config.automove.toggleAutoJump": "Comută Auto-Jump",
+  "config.automove.toggleAutoJump.description": "Activează Auto-Jump în timp ce AutoMove este activ",
+  "key.automove.toggle": "Comută AutoMove",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Activează Auto-Jump în timp ce AutoMove este activ",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

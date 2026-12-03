@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Pennbroñs",
+  "config.automove.alwaysSprint": "Redek Hep Dremm",
+  "config.automove.alwaysSprint.description": "Redek hep dremm pa vez Auto-Redek aktiv",
+  "config.automove.persistAutoMove": "Steurel Auto-Redek",
+  "config.automove.persistAutoMove.description": "Lerc'h Auto-Redek a-c'hras dimensionoù, serveroù, hag adbreman",
+  "config.automove.showMessage": "Diskouez Kemennoù",
+  "config.automove.showMessage.description": "Diskouez kemennoù pa vez Auto-Redek tollet",
+  "config.automove.toggleAutoJump": "Togla Auto-Lamm",
+  "config.automove.toggleAutoJump.description": "Aotren Auto-Lamm pa vez Auto-Redek aktiv",
+  "key.automove.toggle": "Togla Auto-Redek",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Aotren Auto-Lamm pa vez Auto-Redek aktiv",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

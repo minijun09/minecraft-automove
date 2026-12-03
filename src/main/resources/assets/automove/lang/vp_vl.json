@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Genevalot",
+  "config.automove.alwaysSprint": "Sempre Velocxa",
+  "config.automove.alwaysSprint.description": "Velocxa alema dun Auto-Kur xa aktiva, vole",
+  "config.automove.persistAutoMove": "Persistem Auto-Kur",
+  "config.automove.persistAutoMove.description": "Mantene Auto-Kur tra dimensios, servols, et reaviv",
+  "config.automove.showMessage": "Mostrem Mesaje",
+  "config.automove.showMessage.description": "Mostrem mesaje kun Auto-Kur toggles, plesme",
+  "config.automove.toggleAutoJump": "Togglem Auto-Salta",
+  "config.automove.toggleAutoJump.description": "Enablem Auto-Salta dun Auto-Kur aktiva",
+  "key.automove.toggle": "Togglem Auto-Kur",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Enablem Auto-Salta dun Auto-Kur aktiva",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

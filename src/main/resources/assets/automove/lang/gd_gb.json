@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Coitcheann",
+  "config.automove.alwaysSprint": "Ruith an-còmhnaidh",
+  "config.automove.alwaysSprint.description": "Ruith an-còmhnaidh fhad 's a tha Auto-Ruith gnìomhach",
+  "config.automove.persistAutoMove": "Cum Auto-Ruith Buan",
+  "config.automove.persistAutoMove.description": "Cum Auto-Ruith tarsainn thamainn, fhrithealaichean, agus ath-bheothachadh",
+  "config.automove.showMessage": "Seall Teachdaireachd",
+  "config.automove.showMessage.description": "Seall teachdaireachd nuair a bhios Auto-Ruith a' togail",
+  "config.automove.toggleAutoJump": "Togla Auto-Leum",
+  "config.automove.toggleAutoJump.description": "Cuir an comas Auto-Leum fhad 's a tha Auto-Ruith gnìomhach",
+  "key.automove.toggle": "Togla Auto-Ruith",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Cuir an comas Auto-Leum fhad 's a tha Auto-Ruith gnìomhach",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

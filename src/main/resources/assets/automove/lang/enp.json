@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Main",
+  "config.automove.alwaysSprint": "Ever-run",
+  "config.automove.alwaysSprint.description": "Ever-run when AutoMovening",
+  "config.automove.persistAutoMove": "Hold AutoMovening",
+  "config.automove.persistAutoMove.description": "Keep AutoMovening over worlds, hosts, and newbirth",
+  "config.automove.showMessage": "Show word",
+  "config.automove.showMessage.description": "Show word when AutoMovening is switched",
+  "config.automove.toggleAutoJump": "Toggle Self-Leap",
+  "config.automove.toggleAutoJump.description": "Turn on Self-Leap when AutoMovening is live",
+  "key.automove.toggle": "Toggle AutoMovening",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Turn on Self-Leap when AutoMovening is live",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

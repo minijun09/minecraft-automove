@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Үндүстүнь",
+  "config.automove.alwaysSprint": "Һүмэ быллыахпын",
+  "config.automove.alwaysSprint.description": "Авто-абыйа сокуонньу быллыахпын һүмэ быллыахпын",
+  "config.automove.persistAutoMove": "Авто-абыйаны сохра",
+  "config.automove.persistAutoMove.description": "Авто-абыйаны түмүүлүүнү, сирбээйи ииһинээ уҥа",
+  "config.automove.showMessage": "Биллэри көруулэ",
+  "config.automove.showMessage.description": "Авто-абыйаны ӧйдүүрүлэҕэнэ биллэрни көруулэ",
+  "config.automove.toggleAutoJump": "Авто-сокуйу ӧйдүүрүлэ",
+  "config.automove.toggleAutoJump.description": "Авто-абыйа сокуонньу булла авто-сокуйу ӧйдүүрүлэ",
+  "key.automove.toggle": "Авто-абыйаны ӧйдүүрүлэ",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Авто-абыйа сокуонньу булла авто-сокуйу ӧйдүүрүлэ",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

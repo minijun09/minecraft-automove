@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "ਆਮ",
+  "config.automove.alwaysSprint": "ਹਮੇਸ਼ਾ ਦੌੜੋ",
+  "config.automove.alwaysSprint.description": "ਆਟੋ-ਰਨ ਸਰਗਰਮ ਹੋਣ ਵੇਲੇ ਹਮੇਸ਼ਾ ਦੌੜੋ",
+  "config.automove.persistAutoMove": "ਆਟੋ-ਰਨ ਜਾਰੀ ਰਖੋ",
+  "config.automove.persistAutoMove.description": "ਮਾਪਾਂ, ਸਰਵਰਾਂ ਅਤੇ ਦੁਬਾਰਾ ਜਨਮ ਵਿਚ ਆਟੋ-ਰਨ ਨੂੰ ਸਰਗਰਮ ਰਖੋ",
+  "config.automove.showMessage": "ਸੁਨੇਹਾ ਦਿਖਾਓ",
+  "config.automove.showMessage.description": "ਆਟੋ-ਰਨ ਟੋਗਲ ਕਰਦੇ ਸਮੇ ਸੁਨੇਹਾ ਦਿਖਾਓ",
+  "config.automove.toggleAutoJump": "ਆਟੋ-ਜੰਪ ਟੋਗਲ ਕਰੋ",
+  "config.automove.toggleAutoJump.description": "ਆਟੋ-ਰਨ ਸਰਗਰਮ ਹੋਣ ਵੇਲੇ ਆਟੋ-ਜੰਪ ਸਮਰਥ ਕਰੋ",
+  "key.automove.toggle": "ਆਟੋ-ਰਨ ਟੋਗਲ ਕਰੋ",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "ਆਟੋ-ਰਨ ਸਰਗਰਮ ਹੋਣ ਵੇਲੇ ਆਟੋ-ਜੰਪ ਸਮਰਥ ਕਰੋ",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

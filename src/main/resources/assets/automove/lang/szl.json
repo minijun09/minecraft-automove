@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Ogółne",
+  "config.automove.alwaysSprint": "Zawsze biegej",
+  "config.automove.alwaysSprint.description": "Zawsze biegej, gdy je auto-bieg aktywny",
+  "config.automove.persistAutoMove": "Zachowej auto-bieg",
+  "config.automove.persistAutoMove.description": "Zachowej auto-bieg podczas zymjeny wymjaran, serwerow i odrodzenja",
+  "config.automove.showMessage": "Pokej wiadomość",
+  "config.automove.showMessage.description": "Pokej wiadomość, gdy je auto-bieg przełączany",
+  "config.automove.toggleAutoJump": "Przełącz auto-skok",
+  "config.automove.toggleAutoJump.description": "Włącz auto-skok, gdy je auto-bieg aktywny",
+  "key.automove.toggle": "Przełącz auto-bieg",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Włącz auto-skok, gdy je auto-bieg aktywny",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Coaranya",
+  "config.automove.alwaysSprint": "Mellon Mernya",
+  "config.automove.alwaysSprint.description": "Mernya i mellon e noro lanta i Auro-Rasta ear vennya",
+  "config.automove.persistAutoMove": "Coitanya i Auro-Rasta",
+  "config.automove.persistAutoMove.description": "Nauva i Auro-Rasta ara alar, servatar, ar mirëa ve anar",
+  "config.automove.showMessage": "Tirnë Súma",
+  "config.automove.showMessage.description": "Nauva súma ve ya Auro-Rasta tilya, naa sui naa",
+  "config.automove.toggleAutoJump": "Tilya i Auro-Aina",
+  "config.automove.toggleAutoJump.description": "Coira Auro-Aina ve i Auro-Rasta vennya",
+  "key.automove.toggle": "Tilya i Auro-Rasta",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Coira Auro-Aina ve i Auro-Rasta vennya",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

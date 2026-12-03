@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Përgjithshme",
+  "config.automove.alwaysSprint": "Gjerithmonë Ekzekutim",
+  "config.automove.alwaysSprint.description": "Gjerithmonë vrapim kur Auto-Vrapimi është aktiv",
+  "config.automove.persistAutoMove": "Mbaje Auto-Vrapimin",
+  "config.automove.persistAutoMove.description": "Mbaje Auto-Vrapimin të ndezur gjatë dimensioneve, serverëve dhe rindjejes",
+  "config.automove.showMessage": "Shfaq Mesazh",
+  "config.automove.showMessage.description": "Shfaq mesazh kur Auto-Vrapimi është i ndezur",
+  "config.automove.toggleAutoJump": "Aktivizo Auto-Kërcim",
+  "config.automove.toggleAutoJump.description": "Aktivizo Auto-Kërcimin kur Auto-Vrapimi është aktiv",
+  "key.automove.toggle": "Aktivizo Auto-Vrapimin",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Aktivizo Auto-Kërcimin kur Auto-Vrapimi është aktiv",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

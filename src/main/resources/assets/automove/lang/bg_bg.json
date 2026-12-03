@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Основно",
+  "config.automove.alwaysSprint": "Винаги спринт",
+  "config.automove.alwaysSprint.description": "Винаги спринтване, докато е активен Авто-бяганието",
+  "config.automove.persistAutoMove": "Запазване на Авто-бяганието",
+  "config.automove.persistAutoMove.description": "Запазете Авто-бяганието при смяна на размери, сървъри и възраждане",
+  "config.automove.showMessage": "Показване на съобщение",
+  "config.automove.showMessage.description": "Показване на съобщение при превключване на Авто-бяганието",
+  "config.automove.toggleAutoJump": "Превключване на Авто-скока",
+  "config.automove.toggleAutoJump.description": "Активиране на Авто-скока, докато е активен Авто-бяганието",
+  "key.automove.toggle": "Превключване на Авто-бяганието",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Активиране на Авто-скока, докато е активен Авто-бяганието",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

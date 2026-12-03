@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Algemeen",
+  "config.automove.alwaysSprint": "Altyd hardloop",
+  "config.automove.alwaysSprint.description": "Hardloop altyd terwyl Outo-Hardloop aktief is",
+  "config.automove.persistAutoMove": "Volhou Outo-Hardloop",
+  "config.automove.persistAutoMove.description": "Hou Outo-Hardloop aan oor dimensies, bedieners en herleef",
+  "config.automove.showMessage": "Wys boodskap",
+  "config.automove.showMessage.description": "Wys 'n boodskap wanneer Outo-Hardloop aangeskakel word",
+  "config.automove.toggleAutoJump": "Wissel Outo-Spring",
+  "config.automove.toggleAutoJump.description": "Aktiveer Outo-Spring terwyl Outo-Hardloop aktief is",
+  "key.automove.toggle": "Wissel Outo-Hardloop",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Aktiveer Outo-Spring terwyl Outo-Hardloop aktief is",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

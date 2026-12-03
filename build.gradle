@@ -80,7 +80,7 @@ publisher {
 	setDisableMalwareScanner(true) // Disable the built in Fractureizer scanner
 	setJavaVersions([JavaVersion.VERSION_25]) // Currently only used by CurseForge
 	github {
-		repo("emonadeo/autorun")
+		repo("minijun09/minecraft-automove")
 		displayName("v${project.mod_version} (Minecraft ${project.minecraft_version})")
 		tag("mc${project.minecraft_version}-v${project.mod_version}")
 		createTag(true)

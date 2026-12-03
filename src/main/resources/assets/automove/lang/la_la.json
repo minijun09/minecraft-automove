@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Universalis",
+  "config.automove.alwaysSprint": "Semper Currentio",
+  "config.automove.alwaysSprint.description": "Semper curre dum Auto-Currentio activum est",
+  "config.automove.persistAutoMove": "Persevera Auto-Currentio",
+  "config.automove.persistAutoMove.description": "Retine Auto-Currentio per dimensiones, servos, et renascentia",
+  "config.automove.showMessage": "Monere Nuntio",
+  "config.automove.showMessage.description": "Monere nuntio cum Auto-Currentio commutatur",
+  "config.automove.toggleAutoJump": "Commuta Auto-Saltus",
+  "config.automove.toggleAutoJump.description": "Accende Auto-Saltus dum Auto-Currentio activum est",
+  "key.automove.toggle": "Commuta Auto-Currentio",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Accende Auto-Saltus dum Auto-Currentio activum est",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

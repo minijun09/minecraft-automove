@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "ທົ່ວໄປ",
+  "config.automove.alwaysSprint": "ແລ່ນກະຕືກຕໍ່ໄປ",
+  "config.automove.alwaysSprint.description": "ແລ່ນກະຕືກຕໍ່ໄປເມື່ອ ແລ່ນໂດຍອັດຕະໂນມັດ ເຮັດວຽກ",
+  "config.automove.persistAutoMove": "ຮັກສາ ແລ່ນໂດຍອັດຕະໂນມັດ",
+  "config.automove.persistAutoMove.description": "ຮັກສາສະຖານະ ແລ່ນໂດຍອັດຕະໂນມັດ ໃນເວລາປ່ຽນຂະໜາດ, ເຊີບເວີ ແລະ ຟື້ນຕົວ",
+  "config.automove.showMessage": "ສະແດງຂໍ້ຄວາມ",
+  "config.automove.showMessage.description": "ສະແດງຂໍ້ຄວາມເມື່ອສະລັບ ແລ່ນໂດຍອັດຕະໂນມັດ",
+  "config.automove.toggleAutoJump": "ສະລັບ ກະໂດດໂດຍອັດຕະໂນມັດ",
+  "config.automove.toggleAutoJump.description": "ເປີດໃຊ້ ກະໂດດໂດຍອັດຕະໂນມັດ ເມື່ອ ແລ່ນໂດຍອັດຕະໂນມັດ ເຮັດວຽກ",
+  "key.automove.toggle": "ສະລັບ ແລ່ນໂດຍອັດຕະໂນມັດ",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "ເປີດໃຊ້ ກະໂດດໂດຍອັດຕະໂນມັດ ເມື່ອ ແລ່ນໂດຍອັດຕະໂນມັດ ເຮັດວຽກ",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

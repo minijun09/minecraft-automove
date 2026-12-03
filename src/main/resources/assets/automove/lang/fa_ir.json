@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "عمومی",
+  "config.automove.alwaysSprint": "همیشه تند دویدن",
+  "config.automove.alwaysSprint.description": "همیشه تند بدویید در حالی که اجرای خودکار فعال است",
+  "config.automove.persistAutoMove": "تداوم اجرای خودکار",
+  "config.automove.persistAutoMove.description": "اجرای خودکار را در سراسر ابعاد، سرورها و باززندگی حفظ کنید",
+  "config.automove.showMessage": "نمایش پیام",
+  "config.automove.showMessage.description": "نمایش پیام هنگام تغییر اجرای خودکار",
+  "config.automove.toggleAutoJump": "تغییر پرش خودکار",
+  "config.automove.toggleAutoJump.description": "فعال کردن پرش خودکار در حالی که اجرای خودکار فعال است",
+  "key.automove.toggle": "تغییر اجرای خودکار",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "فعال کردن پرش خودکار در حالی که اجرای خودکار فعال است",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Lliqta",
+  "config.automove.alwaysSprint": "Sulpaña Simiña",
+  "config.automove.alwaysSprint.description": "Sulpaña simiña hina Auto-Sulpaña kachkana",
+  "config.automove.persistAutoMove": "Aklli Auto-Sulpaña",
+  "config.automove.persistAutoMove.description": "Aklli Auto-Sulpaña llaquipi, servirkunapi, huan berrinkachipi",
+  "config.automove.showMessage": "Rikuchiy Rimay",
+  "config.automove.showMessage.description": "Rikuchiy rimay hina Auto-Sulpaña sasachina",
+  "config.automove.toggleAutoJump": "Sasa Auto-Llayt'a",
+  "config.automove.toggleAutoJump.description": "Kallpachiy Auto-Llayt'a hina Auto-Sulpaña kachkana",
+  "key.automove.toggle": "Sasa Auto-Sulpaña",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Kallpachiy Auto-Llayt'a hina Auto-Sulpaña kachkana",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

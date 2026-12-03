@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Xeneral",
+  "config.automove.alwaysSprint": "Correr siempre",
+  "config.automove.alwaysSprint.description": "Correr siempre mientras que la Carrera Automática ta activá",
+  "config.automove.persistAutoMove": "Caltener la Carrera Automática",
+  "config.automove.persistAutoMove.description": "Caltener la Carrera Automática activá antre dimensiones, servidores y reapariciones",
+  "config.automove.showMessage": "Amosar mensax",
+  "config.automove.showMessage.description": "Amosar un mensax cuando se cambie la Carrera Automática",
+  "config.automove.toggleAutoJump": "Cambiar el Sautu Automáticu",
+  "config.automove.toggleAutoJump.description": "Habilitar el Sautu Automáticu mientras que la Carrera Automática ta activá",
+  "key.automove.toggle": "Cambiar la Carrera Automática",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Habilitar el Sautu Automáticu mientras que la Carrera Automática ta activá",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

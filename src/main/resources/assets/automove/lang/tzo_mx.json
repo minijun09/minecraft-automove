@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "B'ey Jantik",
+  "config.automove.alwaysSprint": "Yaj Xyoj Kayem",
+  "config.automove.alwaysSprint.description": "Yaj xyoj kayem ta'ox te Auto-Kayem aywa",
+  "config.automove.persistAutoMove": "Toj Te Auto-Kayem",
+  "config.automove.persistAutoMove.description": "Toj te Auto-Kayem xyul ti'eb, serviryo, ta'ox sats'ik",
+  "config.automove.showMessage": "Akabil K'exu",
+  "config.automove.showMessage.description": "Akabil k'exu ta'ox te Auto-Kayem tzoik",
+  "config.automove.toggleAutoJump": "Tzoik Auto-Ik'",
+  "config.automove.toggleAutoJump.description": "Ak'ot Auto-Ik' ta'ox te Auto-Kayem aywa",
+  "key.automove.toggle": "Tzoik Auto-Kayem",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Ak'ot Auto-Ik' ta'ox te Auto-Kayem aywa",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

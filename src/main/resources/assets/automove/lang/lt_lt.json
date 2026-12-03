@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Bendras",
+  "config.automove.alwaysSprint": "Visada bėgti",
+  "config.automove.alwaysSprint.description": "Visada bėk, kai Auto-Bėgimas yra aktyvus",
+  "config.automove.persistAutoMove": "Išsaugoti Auto-Bėgimą",
+  "config.automove.persistAutoMove.description": "Išsaugokite Auto-Bėgimą per dimensijas, serverius ir prisikėlimus",
+  "config.automove.showMessage": "Rodyti žinutę",
+  "config.automove.showMessage.description": "Rodyti žinutę, kai Auto-Bėgimas yra įjungtas",
+  "config.automove.toggleAutoJump": "Perjungti Auto-Šuolį",
+  "config.automove.toggleAutoJump.description": "Įjunkite Auto-Šuolį, kai Auto-Bėgimas yra aktyvus",
+  "key.automove.toggle": "Perjungti Auto-Bėgimą",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Įjunkite Auto-Šuolį, kai Auto-Bėgimas yra aktyvus",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "כללי",
+  "config.automove.alwaysSprint": "תמיד ריצה",
+  "config.automove.alwaysSprint.description": "תמיד רוץ כאשר AutoMove פעיל",
+  "config.automove.persistAutoMove": "שמור AutoMove",
+  "config.automove.persistAutoMove.description": "שמור את AutoMove מחוצבות, שרתים וגמימה",
+  "config.automove.showMessage": "הצג הודעה",
+  "config.automove.showMessage.description": "הצג הודעה כאשר AutoMove מופעל",
+  "config.automove.toggleAutoJump": "הפעל Auto-Jump",
+  "config.automove.toggleAutoJump.description": "הפעל Auto-Jump כאשר AutoMove פעיל",
+  "key.automove.toggle": "הפעל AutoMove",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "הפעל Auto-Jump כאשר AutoMove פעיל",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

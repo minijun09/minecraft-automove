@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "General",
+  "config.automove.alwaysSprint": "Always sprint",
+  "config.automove.alwaysSprint.description": "Always sprint while AutoMove is active",
+  "config.automove.persistAutoMove": "Persist AutoMove",
+  "config.automove.persistAutoMove.description": "Keep AutoMove toggled across dimensions, servers, and respawns",
+  "config.automove.showMessage": "Show message",
+  "config.automove.showMessage.description": "Show a message when AutoMove is toggled",
+  "config.automove.toggleAutoJump": "Toggle Auto-Jump",
+  "config.automove.toggleAutoJump.description": "Enable Auto-Jump while AutoMove is active",
+  "key.automove.toggle": "Toggle AutoMove",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Enable Auto-Jump while AutoMove is active",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

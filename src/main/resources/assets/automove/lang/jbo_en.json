@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "cnino prami",
+  "config.automove.alwaysSprint": "fatci klani sproti",
+  "config.automove.alwaysSprint.description": "sproti cu cnino fi lo nu autho cu krastu",
+  "config.automove.persistAutoMove": "srera autho",
+  "config.automove.persistAutoMove.description": "lo autho cu srera ca lo prami be fi lo dimna zi'i lo servgu zi'i lo cnino",
+  "config.automove.showMessage": "prami sanga",
+  "config.automove.showMessage.description": "sanga be fi lo nu autho cu satci be lo prami",
+  "config.automove.toggleAutoJump": "satci autho salti",
+  "config.automove.toggleAutoJump.description": "salti cu krastu ca lo nu autho cu krastu",
+  "key.automove.toggle": "satci autho",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "salti cu krastu ca lo nu autho cu krastu",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

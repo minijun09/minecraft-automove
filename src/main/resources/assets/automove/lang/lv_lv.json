@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Vispārējs",
+  "config.automove.alwaysSprint": "Vienmēr skraidīt",
+  "config.automove.alwaysSprint.description": "Vienmēr skraidiet, kamēr Auto-Skraidīšana ir aktīva",
+  "config.automove.persistAutoMove": "Saglabāt Auto-Skraidīšanu",
+  "config.automove.persistAutoMove.description": "Saglabājiet Auto-Skraidīšanu pāri dimensijām, serveriem un atdzimšanai",
+  "config.automove.showMessage": "Parādīt paziņojumu",
+  "config.automove.showMessage.description": "Parādīt paziņojumu, kad Auto-Skraidīšana ir ieslēgta",
+  "config.automove.toggleAutoJump": "Pārslēgt Auto-Lēcienu",
+  "config.automove.toggleAutoJump.description": "Iespējojiet Auto-Lēcienu, kamēr Auto-Skraidīšana ir aktīva",
+  "key.automove.toggle": "Pārslēgt Auto-Skraidīšanu",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Iespējojiet Auto-Lēcienu, kamēr Auto-Skraidīšana ir aktīva",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

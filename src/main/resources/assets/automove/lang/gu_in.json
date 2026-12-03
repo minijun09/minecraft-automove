@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "સામાન્ય",
+  "config.automove.alwaysSprint": "હંમેશા દોડો",
+  "config.automove.alwaysSprint.description": "ઑટો-રન સક્રિય હોય તો હંમેશા દોડો",
+  "config.automove.persistAutoMove": "ઑટો-રન ચાલુ રાખો",
+  "config.automove.persistAutoMove.description": "પરિમાણો, સર્વર અને પુનર્જન્મ માટે ઑટો-રન ચાલુ રાખો",
+  "config.automove.showMessage": "સંદેશ બતાવો",
+  "config.automove.showMessage.description": "ઑટો-રન ટોગલ કરવામાં આવે ત્યારે સંદેશ બતાવો",
+  "config.automove.toggleAutoJump": "ઑટો-જમ્પ ટોગલ કરો",
+  "config.automove.toggleAutoJump.description": "ઑટો-રન સક્રિય હોય તો ઑટો-જમ્પ સક્ષમ કરો",
+  "key.automove.toggle": "ઑટો-રન ટોગલ કરો",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "ઑટો-રન સક્રિય હોય તો ઑટો-જમ્પ સક્ષમ કરો",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Huecauh",
+  "config.automove.alwaysSprint": "Nehuatl Ollin",
+  "config.automove.alwaysSprint.description": "Nehuatl ollin ipan ye Auto-Ollin piya",
+  "config.automove.persistAutoMove": "Nextlaooa Auto-Ollin",
+  "config.automove.persistAutoMove.description": "Nextlaooa Auto-Ollin in tepeyacalli, tlapixcalli, zan cemilhuitl",
+  "config.automove.showMessage": "Tlatemoui Nexticpac",
+  "config.automove.showMessage.description": "Tlatemoui nexticpac ipan ye Auto-Ollin nahuatiloni",
+  "config.automove.toggleAutoJump": "Nahuatiloni Auto-Nextlani",
+  "config.automove.toggleAutoJump.description": "Pihui Auto-Nextlani ipan ye Auto-Ollin piya",
+  "key.automove.toggle": "Nahuatiloni Auto-Ollin",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Pihui Auto-Nextlani ipan ye Auto-Ollin piya",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

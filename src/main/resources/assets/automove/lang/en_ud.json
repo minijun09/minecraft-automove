@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "lɐɹǝuƎ",
+  "config.automove.alwaysSprint": "ʇᴎᴚS s⅄ꓥ∀",
+  "config.automove.alwaysSprint.description": "uᴚ-oʇu∀ sᴉ ʇᴀ ǝlᴉɥʍ ʇᴎɹdS s⅄ꓥ∀",
+  "config.automove.persistAutoMove": "uᴚ-oʇn∀ ʇsᴉɹsǝԀ",
+  "config.automove.persistAutoMove.description": "sɯɹǝdsɹ puɐ 'sɹǝʌɹǝs 'suoᴉsuǝɯᴉp ssoɔɐ pǝlƃƃoʇ uᴚ-oʇn∀ dǝǝⱩ",
+  "config.automove.showMessage": "ǝƃɐssǝM ʍoɥS",
+  "config.automove.showMessage.description": "pǝlƃƃoʇ sᴉ uᴚ-oʇn∀ uǝɥʍ ǝƃɐssǝɯ ɐ ʍoɥS",
+  "config.automove.toggleAutoJump": "dɯnſ oʇn∀ǝlƃƃoⱯ",
+  "config.automove.toggleAutoJump.description": "ǝʌᴉʇɔɐ sᴉ uᴚ-oʇn∀ ǝlᴉɥʍ dɯnſ-oʇn∀ǝlqɐuƎ",
+  "key.automove.toggle": "uᴚ-oʇn∀ ǝlƃƃoⱯ",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "ǝʌᴉʇɔɐ sᴉ uᴚ-oʇn∀ ǝlᴉɥʍ dɯnſ-oʇn∀ǝlqɐuƎ",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "General, Aye!",
+  "config.automove.alwaysSprint": "Always Sails Swiftly",
+  "config.automove.alwaysSprint.description": "Aye, let the scallywag sprint whilst AutoMove be active, savvy?",
+  "config.automove.persistAutoMove": "Hoist the Mainsail o' AutoMove",
+  "config.automove.persistAutoMove.description": "Keep yer AutoMove flag flyin' 'cross dimensions, servers, and respawns, ye scurvy dog",
+  "config.automove.showMessage": "Raise the Parley Flag",
+  "config.automove.showMessage.description": "Show a message when AutoMove toggles, or walk the plank!",
+  "config.automove.toggleAutoJump": "Toggle the Peg-Leg Leap",
+  "config.automove.toggleAutoJump.description": "Enable the Auto-Jump whilst the AutoMove sails be unfurled",
+  "key.automove.toggle": "Hoist or Lower AutoMove",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Enable the Auto-Jump whilst the AutoMove sails be unfurled",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

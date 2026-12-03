@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Üldine",
+  "config.automove.alwaysSprint": "Alati jooksmises",
+  "config.automove.alwaysSprint.description": "Jookse alati, kui Auto-Jooks on aktiivne",
+  "config.automove.persistAutoMove": "Halda Auto-Jooksu",
+  "config.automove.persistAutoMove.description": "Halda Auto-Jooksu lubatuna üle dimensioonide, serverite ja taassiidumiste",
+  "config.automove.showMessage": "Kuva sõnum",
+  "config.automove.showMessage.description": "Kuva sõnum, kui Auto-Jooks lülitatakse",
+  "config.automove.toggleAutoJump": "Lülita Auto-Hüpe",
+  "config.automove.toggleAutoJump.description": "Luba Auto-Hüpe, kui Auto-Jooks on aktiivne",
+  "key.automove.toggle": "Lülita Auto-Jooks",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Luba Auto-Hüpe, kui Auto-Jooks on aktiivne",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

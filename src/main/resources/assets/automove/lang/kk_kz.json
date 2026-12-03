@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "Жалпы",
+  "config.automove.alwaysSprint": "Әрқашан жүгіру",
+  "config.automove.alwaysSprint.description": "Автоматты жүгіру белсенді болғанда әрқашан жүгіру",
+  "config.automove.persistAutoMove": "Автоматты жүгірілікті сақтау",
+  "config.automove.persistAutoMove.description": "Өлшем, сервер және қайта туғу кезінде автоматты жүгіру күйін сақтап қалу",
+  "config.automove.showMessage": "Хабарлама көрсету",
+  "config.automove.showMessage.description": "Автоматты жүгірілік ауыстырылғанда хабарлама көрсету",
+  "config.automove.toggleAutoJump": "Автоматты секіруді ауыстыру",
+  "config.automove.toggleAutoJump.description": "Автоматты жүгіру белсенді болғанда автоматты секіруді қосу",
+  "key.automove.toggle": "Автоматты жүгірілік ауыстыру",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "Автоматты жүгіру белсенді болғанда автоматты секіруді қосу",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

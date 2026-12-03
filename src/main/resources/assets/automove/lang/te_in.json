@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "సాధారణ",
+  "config.automove.alwaysSprint": "ఎల్లప్పుడు పరుగెత్తు",
+  "config.automove.alwaysSprint.description": "ఆటో-రన్ చేతనమైనప్పుడు ఎల్లప్పుడు పరుగెత్తు",
+  "config.automove.persistAutoMove": "ఆటో-రన్ కొనసాగించు",
+  "config.automove.persistAutoMove.description": "కొలతలు, సర్వర్‌లు మరియు పునరుత్థానం అంతటా ఆటో-రన్ సక్రియంగా ఉంచండి",
+  "config.automove.showMessage": "సందేశం చూపించు",
+  "config.automove.showMessage.description": "ఆటో-రన్ టోగిల్ చేయబడినప్పుడు సందేశం చూపించు",
+  "config.automove.toggleAutoJump": "ఆటో-జంప్ టోగిల్ చేయు",
+  "config.automove.toggleAutoJump.description": "ఆటో-రన్ చేతనమైనప్పుడు ఆటో-జంప్ చేతనం చేయు",
+  "key.automove.toggle": "ఆటో-రన్ టోగిల్ చేయు",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "ఆటో-రన్ చేతనమైనప్పుడు ఆటో-జంప్ చేతనం చేయు",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}

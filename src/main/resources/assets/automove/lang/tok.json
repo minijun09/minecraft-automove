@@ -1,0 +1,16 @@
+{
+  "config.automove.general": "ona pi seme",
+  "config.automove.alwaysSprint": "pana sinpin",
+  "config.automove.alwaysSprint.description": "sina sinpin lon tenpo ale, jan pi AutoMove li lon",
+  "config.automove.persistAutoMove": "AutoMove li lon",
+  "config.automove.persistAutoMove.description": "AutoMove li lon insa lon lete ale, pi telo ale, pi seli ale",
+  "config.automove.showMessage": "pali toki",
+  "config.automove.showMessage.description": "pali toki sin, lon tenpo pi AutoMove li pali pona",
+  "config.automove.toggleAutoJump": "sike taso jump",
+  "config.automove.toggleAutoJump.description": "jump li lon, lon tenpo pi AutoMove li lon",
+  "key.automove.toggle": "pali pi AutoMove",
+  "title.automove.config": "AutoMove",
+  "config.automove.autoJump.description": "jump li lon, lon tenpo pi AutoMove li lon",
+  "commands.automove.disable": "Deactivating AutoMove",
+  "commands.automove.enable": "Activating AutoMove"
+}
