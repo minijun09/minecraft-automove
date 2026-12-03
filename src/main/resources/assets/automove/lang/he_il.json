@@ -1,0 +1,14 @@
+{
+  "commands.automove.disable": "מכבה ריצה אוטומטית",
+  "commands.automove.enable": "מפעיל ריצה אוטומטית",
+  "config.automove.alwaysSprint": "רוץ תמיד",
+  "config.automove.alwaysSprint.description": "רוץ תמיד בזמן שהריצה האוטומטית פעילה",
+  "config.automove.autoJump.description": "הפעל קפיצה אוטומטית בזמן שהריצה האוטומטית פעילה",
+  "config.automove.general": "כללי",
+  "config.automove.persistAutoMove": "שמור על ריצה אוטומטית",
+  "config.automove.persistAutoMove.description": "שמור על הריצה האוטומטית פעילה בממדים, שרתים והתחייה שונים",
+  "config.automove.showMessage": "הצג הודעה",
+  "config.automove.showMessage.description": "הצג הודעה בעת הפעלת הריצה האוטומטית",
+  "key.automove.toggle": "הפוך ריצה אוטומטית",
+  "title.automove.config": "AutoMove"
+}
