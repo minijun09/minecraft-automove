@@ -1,13 +1,14 @@
 {
-	"config.autorun.general": "Allgemein",
-	"config.autorun.alwaysSprint": "Automatisches Sprinten",
-	"config.autorun.alwaysSprint.description": "Sprinte dauerhaft beim automatischen Laufen",
-	"config.autorun.persistAutoRun": "Automatisches Laufen speichern",
-	"config.autorun.persistAutoRun.description": "Reaktiviere automatisches Laufen zwischen Welt- und Serverwechsel",
-	"config.autorun.showMessage": "Zeige Nachricht",
-	"config.autorun.showMessage.description": "Zeige bei (De-)Aktivierung eine Nachricht im Chat an",
-	"config.autorun.toggleAutoJump": "Automatisch springen",
-	"config.autorun.toggleAutoJump.description": "Aktiviere automatisches Springen beim automatischen Laufen",
-	"key.autorun.toggle": "Automatisch laufen",
-	"title.autorun.config": "Auto-Run"
+  "commands.autorun.disable": "Deaktiviere automatisches Laufen",
+  "commands.autorun.enable": "Aktiviere automatisches Laufen",
+  "config.autorun.alwaysSprint": "Automatisch sprinten",
+  "config.autorun.alwaysSprint.description": "Beim automatischen Laufen automatisch sprinten",
+  "config.autorun.autoJump.description": "Beim automatischen Laufen automatisch springen",
+  "config.autorun.general": "Allgemein",
+  "config.autorun.persistAutoRun": "Automatisches Laufen beibehalten",
+  "config.autorun.persistAutoRun.description": "Behalte automatisches Laufen zwischen Dimensionen, Servern und Respawns aktiv",
+  "config.autorun.showMessage": "Nachricht anzeigen",
+  "config.autorun.showMessage.description": "Zeige eine Nachricht beim Umschalten vom automatischen Laufen",
+  "key.autorun.toggle": "Automatisch laufen",
+  "title.autorun.config": "Auto-Run"
 }
